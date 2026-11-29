@@ -595,11 +595,11 @@ sc.player_buffs = {
 	[22734] = {
 			{"raw", "mp5_flat", 0, nil, 0, 0},
 	},
-	[35280] = {
-			{"raw", "melee_haste", 1.5, nil, 33, 2},
-	},
 	[28274] = {
 			{"by_attr", "stat_flat", -5, {5,}, 2, 0},
+	},
+	[35280] = {
+			{"raw", "melee_haste", 1.5, nil, 33, 2},
 	},
 	[7405] = {
 			{"by_school", "res_flat", -180, {1,}, 2, 0},

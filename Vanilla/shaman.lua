@@ -5051,8 +5051,8 @@ sc.class_buffs = {
 			{"raw", "player_vuln_phys", 0, nil, 1, 1},
 	},
 	[415144] = {
-			{"raw", "ap_flat", 150, nil, 2, 0},
-			{"by_school", "sp_dmg_flat", 30, {1,2,3,4,5,6,7,}, 2, 1},
+			{"by_attr", "ap_of_stat_pct", 1.5, {4,}, 32, 0},
+			{"raw", "sd_of_ap_pct", 0.35, nil, 32, 1},
 	},
 	[16280] = {
 			{"raw", "melee_haste", 0.29999998, nil, 97, 0},

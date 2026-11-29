@@ -3698,8 +3698,8 @@ sc.player_buffs = {
 			{"raw", "phys_crit", 0.049999997, nil, 32, 0},
 	},
 	[415144] = {
-			{"raw", "ap_flat", 150, nil, 2, 0},
-			{"by_school", "sp_dmg_flat", 30, {1,2,3,4,5,6,7,}, 2, 1},
+			{"by_attr", "ap_of_stat_pct", 1.5, {4,}, 32, 0},
+			{"raw", "sd_of_ap_pct", 0.35, nil, 32, 1},
 	},
 	[24498] = {
 			{"by_school", "crit", 0.099999994, {2,}, 32, 0},

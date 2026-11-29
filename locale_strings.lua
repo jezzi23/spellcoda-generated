@@ -188,7 +188,6 @@ for _, v in ipairs({
   "Damage with %s",
   "Data is from a newer client build",
   "Data is from an older client build, check for an update",
-  "deadzone threshold",
   "Debug: Effect diffs visualizations as raw dump",
   "Default",
   "Default health",
@@ -721,6 +720,7 @@ for _, v in ipairs({
   "Weapon skill with %s",
   "weighing",
   "While this tab is open, ability overlay & tooltips reflect the change below",
+  "within deadzone",
 }) do
   L[v] = v;
 end

@@ -11622,5 +11622,6 @@ sc.shapeshift_passives = {
 			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 0, 1},
 			{"ability", "cost_mod", -1, {770,}, 0, 2},
 			{"ability", "gcd_flat", -0.5, {770,}, 0, 4},
+			{"by_attr", "ap_of_stat_pct", 1, {2,}, 32, 5},
 	},
 };
