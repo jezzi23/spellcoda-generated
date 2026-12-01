@@ -710,6 +710,17 @@ sc.spells = {
 		},
 	},
 	[7294] = {
+		direct = {
+			min = 5,
+			max = 5,
+			var = 0,
+			school1 = schools.holy,
+			coef = 0,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			flags = bit.bor(0, comp_flags.cant_crit),
+		},
 		cast_time = 0,
 		cost = 0,
 		power_type = powers.mana,
@@ -720,8 +731,7 @@ sc.spells = {
 		base_id = 7294,
 		gcd = 1.5000001,
 		train = 1500,
-		anyschool = schools.holy,
-		flags = bit.bor(0, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
 	},
 	[679] = {
 		direct = {
@@ -884,6 +894,17 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.instant, spell_flags.eval, spell_flags.talent),
 	},
 	[10300] = {
+		direct = {
+			min = 16,
+			max = 16,
+			var = 0,
+			school1 = schools.holy,
+			coef = 0,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			flags = bit.bor(0, comp_flags.cant_crit),
+		},
 		cast_time = 0,
 		cost = 0,
 		power_type = powers.mana,
@@ -894,8 +915,7 @@ sc.spells = {
 		base_id = 7294,
 		gcd = 1.5000001,
 		train = 21000,
-		anyschool = schools.holy,
-		flags = bit.bor(0, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
 	},
 	[1328374] = {
 		cast_time = 1.5000001,
@@ -2299,6 +2319,17 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.base_mana_cost),
 	},
 	[10299] = {
+		direct = {
+			min = 12,
+			max = 12,
+			var = 0,
+			school1 = schools.holy,
+			coef = 0,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			flags = bit.bor(0, comp_flags.cant_crit),
+		},
 		cast_time = 0,
 		cost = 0,
 		power_type = powers.mana,
@@ -2309,8 +2340,7 @@ sc.spells = {
 		base_id = 7294,
 		gcd = 1.5000001,
 		train = 12000,
-		anyschool = schools.holy,
-		flags = bit.bor(0, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
 	},
 	[202] = {
 		cast_time = 0,
@@ -3040,6 +3070,17 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.instant),
 	},
 	[10298] = {
+		direct = {
+			min = 8,
+			max = 8,
+			var = 0,
+			school1 = schools.holy,
+			coef = 0,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			flags = bit.bor(0, comp_flags.cant_crit),
+		},
 		cast_time = 0,
 		cost = 0,
 		power_type = powers.mana,
@@ -3050,8 +3091,7 @@ sc.spells = {
 		base_id = 7294,
 		gcd = 1.5000001,
 		train = 6100,
-		anyschool = schools.holy,
-		flags = bit.bor(0, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
 	},
 	[20066] = {
 		cast_time = 0,
@@ -3307,6 +3347,17 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.instant),
 	},
 	[10301] = {
+		direct = {
+			min = 20,
+			max = 20,
+			var = 0,
+			school1 = schools.holy,
+			coef = 0,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			flags = bit.bor(0, comp_flags.cant_crit),
+		},
 		cast_time = 0,
 		cost = 0,
 		power_type = powers.mana,
@@ -3317,8 +3368,7 @@ sc.spells = {
 		base_id = 7294,
 		gcd = 1.5000001,
 		train = 26000,
-		anyschool = schools.holy,
-		flags = bit.bor(0, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
 	},
 	[3127] = {
 		cast_time = 0,
@@ -4703,7 +4753,7 @@ sc.talent_effects = {
 			{"by_attr", "stat_mod", 0.02, {1,}, 32, 0, 0.01, 127941},
 	},
 	[20101] = {
-			{"ability", "cost_mod", -0.099999994, {415068,679,20165,1311606,407798,20375,1311605,20187,1311015,21082,19742,20467,21084,20166,26573,1311649,20271,4987,25894,20154,879,}, 1, 0, 0.01, 82990},
+			{"ability", "cost_mod", -0.099999994, {415068,679,20165,1311606,407798,20375,1311605,20187,1311015,21082,19742,20467,21084,20166,26573,7294,1311649,20271,4987,25894,20154,879,}, 1, 0, 0.01, 82990},
 	},
 	[20150] = {
 			{"raw", "block_value_mod", 0.29999998, nil, 33, 0, 0.01, 110326},
@@ -9293,10 +9343,12 @@ local passives = {
 			{"aura_pts", -1, 0.14999999, {456496,20302,20300,20188,20301,21183,20303,}, 0, 1},
 	},
 	[20091] = {
-			{"aura_pts", -1, 0.25, {10299,10300,10301,10298,7294,}, 0, 0},
+			{"ability", "base_mod", 0.25, {7294,}, 0, 0},
+			{"ability", "base_mod_ot", 0.25, {7294,}, 0, 0},
 	},
 	[20092] = {
-			{"aura_pts", -1, 0.5, {10299,10300,10301,10298,7294,}, 0, 0},
+			{"ability", "base_mod", 0.5, {7294,}, 0, 0},
+			{"ability", "base_mod_ot", 0.5, {7294,}, 0, 0},
 	},
 	[20245] = {
 			{"ability", "base_mod", 0.19999999, {19742,25894,}, 0, 0},

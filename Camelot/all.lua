@@ -3685,8 +3685,8 @@ sc.player_buffs = {
 			{"raw", "player_vuln_phys", 0.5, nil, 1, 1},
 	},
 	[1316387] = {
-			{"by_attr", "stat_flat", -15, {5,}, 2, 0, nil, nil, -0.75, 0, 60},
-			{"by_attr", "stat_flat", -15, {3,}, 2, 1},
+			{"by_attr", "stat_flat", -5, {5,}, 2, 0},
+			{"by_attr", "stat_flat", -5, {3,}, 2, 1},
 	},
 	[15280] = {
 			{"by_school", "res_flat", -300, {1,}, 2, 0},

@@ -188,6 +188,7 @@ for _, v in ipairs({
   "Damage with %s",
   "Data is from a newer client build",
   "Data is from an older client build, check for an update",
+  "Debug",
   "Debug: Effect diffs visualizations as raw dump",
   "Default",
   "Default health",
