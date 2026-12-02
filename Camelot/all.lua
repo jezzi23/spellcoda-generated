@@ -456,7 +456,7 @@ sc.player_buffs = {
 			{"by_attr", "stat_flat", 20, {1,}, 2, 0},
 	},
 	[29039] = {
-			{"raw", "mp5_flat", 300, nil, 0, 0},
+			{"raw", "mp5_flat", 375, nil, 0, 0},
 	},
 	[467910] = {
 			{"raw", "block_value_flat", 30, nil, 2, 0},
@@ -668,7 +668,7 @@ sc.player_buffs = {
 			{"raw", "melee_haste", 0.099999994, nil, 97, 0},
 	},
 	[468767] = {
-			{"raw", "mp5_flat", 850, nil, 0, 0},
+			{"raw", "mp5_flat", 1063, nil, 0, 0},
 	},
 	[412326] = {
 			{"by_school", "dmg_mod", 0.099999994, {1,2,3,4,5,6,7,}, 1, 0},
@@ -1004,7 +1004,7 @@ sc.player_buffs = {
 			{"by_attr", "stat_flat", -6, {5,}, 2, 1, nil, nil, -0.15, 20, 60},
 	},
 	[22734] = {
-			{"raw", "mp5_flat", 700, nil, 0, 0},
+			{"raw", "mp5_flat", 875, nil, 0, 0},
 	},
 	[7405] = {
 			{"by_school", "res_flat", -180, {1,}, 2, 0},
@@ -1266,7 +1266,7 @@ sc.player_buffs = {
 			{"raw", "phys_mod", 0.14999999, nil, 1, 1},
 	},
 	[1291782] = {
-			{"raw", "mp5_flat", 174, nil, 0, 0},
+			{"raw", "mp5_flat", 218, nil, 0, 0},
 	},
 	[23262] = {
 			{"raw", "ap_flat", -10, nil, 2, 0, nil, nil, -2, 5, 60},
@@ -2744,7 +2744,7 @@ sc.player_buffs = {
 			{"raw", "dodge", -0.01, nil, 2, 0},
 	},
 	[1135] = {
-			{"raw", "mp5_flat", 332, nil, 0, 0},
+			{"raw", "mp5_flat", 415, nil, 0, 0},
 	},
 	[440668] = {
 			{"raw", "ap_mod", 0.03, nil, 32, 0},
@@ -3568,7 +3568,7 @@ sc.player_buffs = {
 			{"by_attr", "stat_flat", 30, {3,}, 2, 1},
 	},
 	[1133] = {
-			{"raw", "mp5_flat", 249, nil, 0, 0},
+			{"raw", "mp5_flat", 311, nil, 0, 0},
 	},
 	[1231587] = {
 			{"raw", "melee_haste", 0.049999997, nil, 33, 0},
@@ -3716,7 +3716,7 @@ sc.player_buffs = {
 			{"raw", "rap_flat", 110, nil, 2, 0},
 	},
 	[1137] = {
-			{"raw", "mp5_flat", 489, nil, 0, 0},
+			{"raw", "mp5_flat", 611, nil, 0, 0},
 	},
 	[1251947] = {
 			{"raw", "healing_power_flat", 62, nil, 2, 0},
@@ -4910,7 +4910,7 @@ sc.player_buffs = {
 			{"raw", "regen_while_casting", 1, nil, 0, 1},
 	},
 	[430] = {
-			{"raw", "mp5_flat", 42, nil, 0, 0},
+			{"raw", "mp5_flat", 53, nil, 0, 0},
 	},
 	[20572] = {
 			{"raw", "ap_mod", 0.099999994, nil, 32, 0},
@@ -6932,7 +6932,7 @@ sc.player_buffs = {
 			{"by_school", "res_flat", -60, {2,4,}, 2, 0},
 	},
 	[1269354] = {
-			{"raw", "mp5_flat", 735, nil, 0, 1},
+			{"raw", "mp5_flat", 919, nil, 0, 1},
 	},
 	[19884] = {
 			{"creature", "dmg_mod", 0, {32,}, 1, 1},
@@ -7006,7 +7006,7 @@ sc.player_buffs = {
 			{"by_attr", "stat_flat", 4, {5,}, 2, 0},
 	},
 	[29007] = {
-			{"raw", "mp5_flat", 489, nil, 0, 0},
+			{"raw", "mp5_flat", 611, nil, 0, 0},
 	},
 	[8212] = {
 			{"by_attr", "stat_flat", 8, {1,}, 2, 0},
@@ -7056,7 +7056,7 @@ sc.player_buffs = {
 			{"by_school", "res_flat", -505, {1,}, 2, 0},
 	},
 	[10250] = {
-			{"raw", "mp5_flat", 800, nil, 0, 0},
+			{"raw", "mp5_flat", 1000, nil, 0, 0},
 	},
 	[15602] = {
 			{"raw", "ap_flat", 84, nil, 2, 0},
@@ -7127,7 +7127,7 @@ sc.player_buffs = {
 			{"raw", "player_vuln_phys", 0.19999999, nil, 1, 0},
 	},
 	[431] = {
-			{"raw", "mp5_flat", 104, nil, 0, 0},
+			{"raw", "mp5_flat", 130, nil, 0, 0},
 	},
 	[11734] = {
 			{"by_school", "res_flat", 480, {1,}, 2, 0},
@@ -7417,7 +7417,7 @@ sc.player_buffs = {
 			{"raw", "melee_haste", -0.35, nil, 33, 0},
 	},
 	[432] = {
-			{"raw", "mp5_flat", 174, nil, 0, 0},
+			{"raw", "mp5_flat", 218, nil, 0, 0},
 	},
 	[461615] = {
 			{"by_school", "res_flat", -27, {3,5,}, 2, 0, nil, nil, -1, 8, 56},
@@ -28156,6 +28156,9 @@ sc.passives = {
 			{"raw", "base_res_phys_mod", 0.099999994, nil, 32, 1},
 			{"raw", "hp_mod", -0.049999997, nil, 32, 2},
 	},
+	[13709] = {
+			{"wpn_subclass", "target_res", -0.14999999, {16}, 8, 0},
+	},
 	[29087] = {
 			{"wpn_subclass", "phys_mod", 0.08, {44083}, 9, 0},
 	},
@@ -28417,6 +28420,9 @@ sc.passives = {
 			{"raw", "phys_hit", 0.03, nil, 0, 0},
 			{"by_school", "spell_hit", 0.03, {1,2,3,4,5,6,7,}, 2, 1},
 	},
+	[13706] = {
+			{"wpn_subclass", "phys_crit", 0.049999997, {40960}, 40, 0},
+	},
 	[17208] = {
 			{"raw", "phys_mod", -0.089999996, nil, 1, 0},
 			{"raw", "base_res_phys_mod", 0.049999997, nil, 32, 1},
@@ -28446,6 +28452,9 @@ sc.passives = {
 	[6446] = {
 			{"by_school", "res_flat", 12, {2,3,4,5,6,7,}, 2, 0},
 	},
+	[12700] = {
+			{"wpn_subclass", "phys_crit", 0.01, {131139}, 40, 0},
+	},
 	[19384] = {
 			{"wpn_subclass", "phys_mod", 0.04, {173555}, 9, 0},
 	},
@@ -28455,6 +28464,9 @@ sc.passives = {
 	},
 	[24545] = {
 			{"by_school", "res_flat", 50, {1,}, 2, 0},
+	},
+	[12284] = {
+			{"wpn_subclass", "target_res", -0.14999999, {1072}, 8, 0},
 	},
 	[17219] = {
 			{"raw", "phys_mod", 0.07, nil, 1, 0},
