@@ -7356,7 +7356,7 @@ local class_hostile_buffs = {
 			{"by_school", "vuln_mod", 0.099999994, {6,7,}, 1, 1},
 	},
 	[15258] = {
-			{"by_school", "vuln_mod", 0.02, {6,}, 5, 0},
+			{"by_school", "vuln_mod", 0.03, {6,}, 5, 0},
 	},
 	[425294] = {
 			{"by_school", "vuln_mod", -0.9, {1,2,3,4,5,6,7,}, 1, 0},

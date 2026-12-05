@@ -11,8 +11,8 @@ sc.lookups = {
 };
 sc.dummies = {
 	[14278] = {{125, 125, 0},{15, 15, 1},{1, 1, 2},{180, 180, 3},{0, 0, 4},{0, 0, 5},},
-	[16511] = {{0, 0, 0},{1, 1, 1},{15, 15, 2},{100, 100, 3},{145, 145, 4},},
-	[399956] = {{2, 2, 0},{0, 0, 1},{0, 0, 2},{20, 20, 3},},
+	[16511] = {{0, 0, 0},{1, 1, 1},{40, 40, 2},{145, 145, 3},{210, 210, 4},},
+	[399956] = {{2, 2, 0},{0, 0, 1},{0, 0, 2},{50, 50, 3},},
 };
 sc.spells = {
 	[1328825] = {
@@ -31,8 +31,8 @@ sc.spells = {
 	},
 	[8681] = {
 		direct = {
-			min = 13,
-			max = 17,
+			min = 16,
+			max = 20,
 			var = 0.27272728,
 			school1 = schools.physical,
 			coef = 0,
@@ -175,13 +175,13 @@ sc.spells = {
 	[6761] = {
 		direct = {
 			min = 6,
-			max = 20,
+			max = 22,
 			var = 1.0769231,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 19,
+			per_resource = 21,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -210,8 +210,8 @@ sc.spells = {
 			flags = bit.bor(0, comp_flags.no_attack),
 		},
 		periodic = {
-			min = 6,
-			max = 6,
+			min = 8,
+			max = 8,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 12.000001,
@@ -287,8 +287,8 @@ sc.spells = {
 	},
 	[11290] = {
 		periodic = {
-			min = 92,
-			max = 92,
+			min = 109,
+			max = 109,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 18,
@@ -313,8 +313,8 @@ sc.spells = {
 	},
 	[703] = {
 		periodic = {
-			min = 24,
-			max = 24,
+			min = 28,
+			max = 28,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 18,
@@ -356,8 +356,8 @@ sc.spells = {
 		direct = {
 			base_min = 63,
 			base_max = 63,
-			min = 0.9,
-			max = 0.9,
+			min = 1,
+			max = 1,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -447,8 +447,8 @@ sc.spells = {
 	},
 	[11275] = {
 		periodic = {
-			min = 35,
-			max = 35,
+			min = 41,
+			max = 41,
 			var = 0,
 			tick_time = 2,
 			dur = 6.0000005,
@@ -456,7 +456,7 @@ sc.spells = {
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 4.73,
+			per_resource = 5.58,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
@@ -488,8 +488,8 @@ sc.spells = {
 	},
 	[11273] = {
 		periodic = {
-			min = 16,
-			max = 16,
+			min = 19,
+			max = 19,
 			var = 0,
 			tick_time = 2,
 			dur = 6.0000005,
@@ -497,7 +497,7 @@ sc.spells = {
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 2.96,
+			per_resource = 3.49,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
@@ -544,8 +544,8 @@ sc.spells = {
 	},
 	[8631] = {
 		periodic = {
-			min = 34,
-			max = 34,
+			min = 40,
+			max = 40,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 18,
@@ -678,8 +678,8 @@ sc.spells = {
 	},
 	[11274] = {
 		periodic = {
-			min = 22,
-			max = 22,
+			min = 26,
+			max = 26,
 			var = 0,
 			tick_time = 2,
 			dur = 6.0000005,
@@ -687,7 +687,7 @@ sc.spells = {
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 4.14,
+			per_resource = 4.89,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
@@ -785,8 +785,8 @@ sc.spells = {
 	},
 	[8687] = {
 		direct = {
-			min = 20,
-			max = 26,
+			min = 25,
+			max = 31,
 			var = 0.23529412,
 			school1 = schools.physical,
 			coef = 0,
@@ -825,13 +825,13 @@ sc.spells = {
 	[6760] = {
 		direct = {
 			min = 3,
-			max = 11,
+			max = 13,
 			var = 1.1428572,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 11,
+			per_resource = 12,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -880,8 +880,8 @@ sc.spells = {
 	},
 	[11289] = {
 		periodic = {
-			min = 74,
-			max = 74,
+			min = 87,
+			max = 87,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 18,
@@ -974,8 +974,8 @@ sc.spells = {
 		direct = {
 			base_min = 44,
 			base_max = 44,
-			min = 0.9,
-			max = 0.9,
+			min = 1,
+			max = 1,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -1025,8 +1025,8 @@ sc.spells = {
 		direct = {
 			base_min = 88,
 			base_max = 88,
-			min = 0.9,
-			max = 0.9,
+			min = 1,
+			max = 1,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -1179,14 +1179,14 @@ sc.spells = {
 	},
 	[31016] = {
 		direct = {
-			min = 54,
-			max = 162,
+			min = 60,
+			max = 180,
 			var = 1,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 170,
+			per_resource = 189,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -1233,8 +1233,8 @@ sc.spells = {
 	},
 	[8632] = {
 		periodic = {
-			min = 47,
-			max = 47,
+			min = 55,
+			max = 55,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 18,
@@ -1725,8 +1725,8 @@ sc.spells = {
 	},
 	[11343] = {
 		direct = {
-			min = 76,
-			max = 100,
+			min = 91,
+			max = 121,
 			var = 0.2769231,
 			school1 = schools.physical,
 			coef = 0,
@@ -1968,8 +1968,8 @@ sc.spells = {
 	},
 	[8633] = {
 		periodic = {
-			min = 59,
-			max = 59,
+			min = 70,
+			max = 70,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 18,
@@ -2097,8 +2097,8 @@ sc.spells = {
 	},
 	[11342] = {
 		direct = {
-			min = 62,
-			max = 80,
+			min = 74,
+			max = 96,
 			var = 0.24761905,
 			school1 = schools.physical,
 			coef = 0,
@@ -2180,14 +2180,14 @@ sc.spells = {
 	},
 	[11299] = {
 		direct = {
-			min = 34,
-			max = 102,
+			min = 38,
+			max = 113,
 			var = 1,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 110,
+			per_resource = 122,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -2236,8 +2236,8 @@ sc.spells = {
 		direct = {
 			base_min = 0,
 			base_max = 0,
-			min = 1,
-			max = 1,
+			min = 1.4499999,
+			max = 1.4499999,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -2260,8 +2260,8 @@ sc.spells = {
 	},
 	[8691] = {
 		direct = {
-			min = 29,
-			max = 37,
+			min = 35,
+			max = 45,
 			var = 0.24,
 			school1 = schools.physical,
 			coef = 0,
@@ -2347,8 +2347,8 @@ sc.spells = {
 			flags = bit.bor(0, comp_flags.no_attack),
 		},
 		periodic = {
-			min = 9,
-			max = 9,
+			min = 12,
+			max = 12,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 12.000001,
@@ -2426,8 +2426,8 @@ sc.spells = {
 	},
 	[8640] = {
 		periodic = {
-			min = 11,
-			max = 11,
+			min = 13,
+			max = 13,
 			var = 0,
 			tick_time = 2,
 			dur = 6.0000005,
@@ -2435,7 +2435,7 @@ sc.spells = {
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 2.37,
+			per_resource = 2.8,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
@@ -2641,8 +2641,8 @@ sc.spells = {
 	},
 	[11341] = {
 		direct = {
-			min = 45,
-			max = 57,
+			min = 54,
+			max = 68,
 			var = 0.23684211,
 			school1 = schools.physical,
 			coef = 0,
@@ -2677,8 +2677,8 @@ sc.spells = {
 			flags = bit.bor(0, comp_flags.no_attack),
 		},
 		periodic = {
-			min = 18,
-			max = 18,
+			min = 24,
+			max = 24,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 12.000001,
@@ -2770,14 +2770,14 @@ sc.spells = {
 	},
 	[6762] = {
 		direct = {
-			min = 10,
-			max = 30,
+			min = 11,
+			max = 33,
 			var = 1,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 31,
+			per_resource = 34,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -2795,8 +2795,8 @@ sc.spells = {
 	},
 	[8639] = {
 		periodic = {
-			min = 7,
-			max = 7,
+			min = 8,
+			max = 8,
 			var = 0,
 			tick_time = 2,
 			dur = 6.0000005,
@@ -2804,7 +2804,7 @@ sc.spells = {
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 1.78,
+			per_resource = 2.1,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
@@ -2822,14 +2822,14 @@ sc.spells = {
 	},
 	[11300] = {
 		direct = {
-			min = 48,
-			max = 144,
+			min = 54,
+			max = 161,
 			var = 1,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 151,
+			per_resource = 168,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -3053,14 +3053,14 @@ sc.spells = {
 	},
 	[8624] = {
 		direct = {
-			min = 22,
-			max = 66,
+			min = 25,
+			max = 74,
 			var = 1,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 71,
+			per_resource = 79,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -3136,8 +3136,8 @@ sc.spells = {
 	},
 	[1943] = {
 		periodic = {
-			min = 5,
-			max = 5,
+			min = 6,
+			max = 6,
 			var = 0,
 			tick_time = 2,
 			dur = 6.0000005,
@@ -3145,7 +3145,7 @@ sc.spells = {
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 1.18,
+			per_resource = 1.39,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
@@ -3163,14 +3163,14 @@ sc.spells = {
 	},
 	[8623] = {
 		direct = {
-			min = 15,
-			max = 45,
+			min = 17,
+			max = 50,
 			var = 1,
 			school1 = schools.physical,
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 45,
+			per_resource = 50,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -3341,7 +3341,7 @@ sc.spells = {
 			coef = 0,
 			per_lvl = 0,
 			per_lvl_sq = 0,
-			per_resource = 5,
+			per_resource = 6,
 			jump_amp = 1,
 			flags = bit.bor(0, comp_flags.ignores_mitigation),
 		},
@@ -3423,8 +3423,8 @@ sc.spells = {
 			flags = bit.bor(0, comp_flags.no_attack),
 		},
 		periodic = {
-			min = 14,
-			max = 14,
+			min = 19,
+			max = 19,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 12.000001,
@@ -4076,6 +4076,9 @@ sc.class_buffs = {
 	[5760] = {
 			{"raw", "cast_haste", -0.39999998, nil, 1, 0},
 	},
+	[1329285] = {
+			{"ability", "cost_mod_flat", -10, {5171,1943,2098,}, 64, 2},
+	},
 	[14143] = {
 			{"ability", "crit", 0.39999998, {53,399956,14278,1752,8676,}, 64, 0},
 	},
@@ -4246,7 +4249,7 @@ local class_hostile_buffs = {
 			{"raw", "class_misc", 1, nil, 0, 0},
 	},
 	[16511] = {
-			{"ability", "vuln_mod", 0.14999999, {703,1943,}, 5, 2},
+			{"ability", "vuln_mod", 0.39999998, {703,1943,}, 5, 2},
 	},
 	[449927] = {
 			{"by_school", "sp_dmg_flat", 7, {1,2,3,4,5,6,7,}, 64, 0},
@@ -4347,6 +4350,7 @@ local class_aura_info = {
 	[1310703] = {dur = 6},
 	[1310723] = {dur = 10, stacks = 5},
 	[1328826] = {charges = 1},
+	[1329285] = {dur = 10, charges = 1},
 };
 for k, v in pairs(class_aura_info) do sc.aura_info[k] = v; end
 local set_items = {

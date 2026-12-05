@@ -558,8 +558,8 @@ sc.spells = {
 	},
 	[1235827] = {
 		direct = {
-			min = 10,
-			max = 10,
+			min = 20,
+			max = 20,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -1354,8 +1354,8 @@ sc.spells = {
 	},
 	[1328617] = {
 		direct = {
-			min = 10,
-			max = 10,
+			min = 20,
+			max = 20,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -1993,8 +1993,8 @@ sc.spells = {
 	},
 	[414644] = {
 		direct = {
-			min = 10,
-			max = 10,
+			min = 20,
+			max = 20,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -6200,8 +6200,8 @@ sc.spells = {
 	},
 	[1328616] = {
 		direct = {
-			min = 10,
-			max = 10,
+			min = 20,
+			max = 20,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
@@ -6496,8 +6496,8 @@ sc.spells = {
 	},
 	[1235826] = {
 		direct = {
-			min = 10,
-			max = 10,
+			min = 20,
+			max = 20,
 			var = 0,
 			school1 = schools.physical,
 			coef = 0,
