@@ -11,6 +11,8 @@ sc.lookups = {
 };
 sc.dummies = {
 };
+sc.dummy_values = {
+};
 sc.spells = {
 };
 sc.spids = {

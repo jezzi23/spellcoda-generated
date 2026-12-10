@@ -11,6 +11,8 @@ sc.lookups = {
 };
 sc.dummies = {
 };
+sc.dummy_values = {
+};
 sc.spells = {
 	[32676] = {
 		cast_time = 0,
@@ -6413,7 +6415,7 @@ sc.talent_effects = {
 			{"raw", "mana_mod", 0.08, nil, 32, 0},
 	},
 	[14523] = {
-			{"by_school", "threat", -0.04, {2,7,}, 0, 0},
+			{"by_school", "threat", -0.04, {2,7,}, 1, 0},
 			{"ability", "threat", -0.04, {8129,}, 0, 2},
 	},
 	[15008] = {
@@ -6528,7 +6530,7 @@ sc.talent_effects = {
 			{"ability", "heal_mod", 0.08, {32546,23455,596,139,2050,44041,2061,2054,33076,2060,13908,}, 1, 0},
 	},
 	[14787] = {
-			{"by_school", "threat", -0.19999999, {2,7,}, 0, 0},
+			{"by_school", "threat", -0.19999999, {2,7,}, 1, 0},
 			{"ability", "threat", -0.19999999, {8129,}, 0, 2},
 	},
 	[14783] = {
@@ -6587,7 +6589,7 @@ sc.talent_effects = {
 			{"ability", "effect_mod_ot", 0.02, {10797,2944,18137,15407,589,34914,}, 0, 2},
 	},
 	[14785] = {
-			{"by_school", "threat", -0.12, {2,7,}, 0, 0},
+			{"by_school", "threat", -0.12, {2,7,}, 1, 0},
 			{"ability", "threat", -0.12, {8129,}, 0, 2},
 	},
 	[15327] = {
@@ -6652,7 +6654,7 @@ sc.talent_effects = {
 			{"ability", "effect_mod_ot", 0.03, {10797,2944,18137,15407,589,34914,}, 0, 2},
 	},
 	[14786] = {
-			{"by_school", "threat", -0.16, {2,7,}, 0, 0},
+			{"by_school", "threat", -0.16, {2,7,}, 1, 0},
 			{"ability", "threat", -0.16, {8129,}, 0, 2},
 	},
 	[33174] = {
@@ -6712,7 +6714,7 @@ sc.talent_effects = {
 			{"ability", "cast_mod_flat", -0.4, {14914,2054,585,2060,}, 0, 0},
 	},
 	[14784] = {
-			{"by_school", "threat", -0.08, {2,7,}, 0, 0},
+			{"by_school", "threat", -0.08, {2,7,}, 1, 0},
 			{"ability", "threat", -0.08, {8129,}, 0, 2},
 	},
 	[18535] = {
@@ -7149,6 +7151,9 @@ sc.class_buffs = {
 	[25460] = {
 			{"raw", "phys_dmg_flat", -35, nil, 0, 1},
 	},
+	[2651] = {
+			{"raw", "attacker_melee_hit", -0.19999999, nil, 0, 0},
+	},
 };
 local class_hostile_buffs = {
 	[15258] = {
@@ -7254,6 +7259,7 @@ local class_aura_info = {
 	[602] = {dur = 600, charges = 20},
 	[605] = {dur = 60},
 	[1006] = {dur = 600, charges = 20},
+	[2651] = {dur = 15},
 	[2943] = {dur = 120},
 	[6074] = {dur = 15},
 	[6075] = {dur = 15},

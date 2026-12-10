@@ -1,9 +1,9 @@
 -- THIS FILE IS GENERATED
 local _, sc = ...;
-sc.addon_build_id = 3073;
+sc.addon_build_id = 3091;
 sc.client_name_src = "wow_classic_era";
 sc.client_version_src = "1.15.9.71313";
-sc.hotfixes_fetched_utc = "2026-12-05T11:30:13Z";
+sc.hotfixes_fetched_utc = "2026-12-10T18:42:36Z";
 _, sc.class = UnitClass("player");
 _, _, sc.race = UnitRace("player");
 sc.faction = UnitFactionGroup("player");
@@ -157,6 +157,7 @@ sc.spell_flags = {
 	weapon_skill = bit.lshift(1, 27),
 	quest = bit.lshift(1, 28),
 	heals_caster = bit.lshift(1, 29),
+	unobtainable = bit.lshift(1, 30),
 };
 sc.comp_flags = {
 	cant_crit = bit.lshift(1, 0),
@@ -196,8 +197,12 @@ sc.aura_flags = {
 	weapon_slot_dependent = bit.lshift(1, 7),
 	requires_feral_shapeshift = bit.lshift(1, 8),
 	not_in_raid = bit.lshift(1, 9),
+	requires_pet = bit.lshift(1, 10),
+	requires_no_pet = bit.lshift(1, 11),
 };
+-- weapon subclasses of our own, not native to the client
 sc.feral_skill_as_wpn_subclass_hack = 28;
+sc.shield_as_wpn_subclass_hack = 29;
 sc.wep_subclass_to_normalized_speed = {
 	[1] = 3.3,
 	[16] = 2.8,

@@ -16,6 +16,10 @@ sc.dummies = {
 	[412019] = {{6, 6, 0},{6, 6, 1},{100, 100, 2},},
 	[429142] = {{18, 18, 0},{60, 60, 1},},
 };
+sc.dummy_values = {
+	fanaticism_pct = 60,
+	sacred_shield_pct = 100,
+};
 sc.spells = {
 	[20347] = {
 		periodic = {
@@ -2649,7 +2653,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.applies_mh, comp_flags.no_attack, comp_flags.weapon_pct),
+			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.applies_mh, comp_flags.weapon_pct),
 		},
 		cast_time = 0,
 		cost = 0.12,
@@ -4114,7 +4118,7 @@ sc.talent_effects = {
 			{"by_school", "crit", 0.049999997, {2,}, 32, 0},
 	},
 	[20059] = {
-			{"by_school", "threat", -0.29999998, {1,2,}, 0, 1},
+			{"by_school", "threat", -0.29999998, {1,2,}, 1, 1},
 	},
 	[20113] = {
 			{"wpn_subclass", "phys_mod", 0.06, {136546}, 9, 0},
@@ -4145,7 +4149,7 @@ sc.talent_effects = {
 			{"aura_pts", -1, 0.25, {10290,643,10292,1032,465,10291,10293,}, 0, 0},
 	},
 	[20057] = {
-			{"by_school", "threat", -0.17999999, {1,2,}, 0, 1},
+			{"by_school", "threat", -0.17999999, {1,2,}, 1, 1},
 	},
 	[20042] = {
 			{"aura_pts", -1, 0.04, {25782,25916,19836,19835,19837,19834,19740,19838,25291,}, 0, 0},
@@ -4193,7 +4197,7 @@ sc.talent_effects = {
 			{"wpn_subclass", "phys_hit", 0.02, {165363}, 8, 0},
 	},
 	[20056] = {
-			{"by_school", "threat", -0.12, {1,2,}, 0, 1},
+			{"by_school", "threat", -0.12, {1,2,}, 1, 1},
 	},
 	[20063] = {
 			{"raw", "parry", 0.04, nil, 2, 0},
@@ -4267,10 +4271,10 @@ sc.talent_effects = {
 			{"raw", "base_res_phys_mod", 0.06, nil, 32, 0},
 	},
 	[20058] = {
-			{"by_school", "threat", -0.24, {1,2,}, 0, 1},
+			{"by_school", "threat", -0.24, {1,2,}, 1, 1},
 	},
 	[20049] = {
-			{"by_school", "threat", -0.06, {1,2,}, 0, 1},
+			{"by_school", "threat", -0.06, {1,2,}, 1, 1},
 	},
 	[20332] = {
 			{"ability", "base_mod", 0.14999999, {407798,21084,20154,}, 0, 0},
@@ -4468,8 +4472,8 @@ sc.class_buffs = {
 			{"ability", "crit", 1, {635,458856,20473,25914,}, 64, 0},
 	},
 	[407627] = {
-			{"by_school", "threat", 1.23, {2,}, 0, 0},
-			{"by_school", "threat", 0.5, {1,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", 1.23, {2,}, 1, 0},
+			{"by_school", "threat", 0.5, {1,3,4,5,6,7,}, 1, 1},
 			{"aura_pts", 1, -1, {20049,20056,20059,20058,20057,}, 0, 7},
 	},
 	[458312] = {
@@ -4515,7 +4519,7 @@ sc.class_buffs = {
 			{"raw", "mp5_flat", 30, nil, 0, 0},
 	},
 	[25780] = {
-			{"by_school", "threat", 0.59999996, {2,}, 0, 0},
+			{"by_school", "threat", 0.59999996, {2,}, 1, 0},
 			{"aura_pts", 1, -1, {20049,20056,20059,20058,20057,}, 0, 1},
 	},
 	[53672] = {
@@ -4613,7 +4617,7 @@ sc.class_buffs = {
 			{"ability", "cast_mod_flat", -0.2, {635,458856,}, 64, 0},
 	},
 	[25895] = {
-			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[1020] = {
 			{"raw", "melee_haste", -1, nil, 33, 1},
@@ -8094,7 +8098,7 @@ local set_effects = {
 			{"aura_pts_flat", 0, 0.099999994, {20928,20927,20925,}, 0, 0},
 	},
 	[428490] = {
-			{"by_school", "threat", 0.5, {}, 0, 0},
+			{"by_school", "threat", 0.5, {}, 1, 0},
 	},
 	[467506] = {
 			{"ability", "crit", 0.049999997, {20473,25914,}, 0, 0},

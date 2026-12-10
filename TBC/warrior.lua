@@ -10,6 +10,15 @@ sc.equippable_armors_mask = 95;
 sc.lookups = {
 };
 sc.dummies = {
+	[20504] = {{-1, -1, 0},{-25, -25, 1},},
+	[20505] = {{-2, -2, 0},{-50, -50, 1},},
+	[29623] = {{25, 25, 0},},
+	[12964] = {{10, 10, 0},},
+};
+sc.dummy_values = {
+	unbridled_wrath_rage = 10,
+	weapon_mastery_dodge = {-1,-2,},
+	endless_rage_pct = {25,},
 };
 sc.spells = {
 	[23925] = {
@@ -3908,8 +3917,8 @@ sc.talent_effects = {
 			{"raw", "block_value_mod", 0.19999999, nil, 33, 0},
 	},
 	[12295] = {
-			{"ability", "threat", 0.21, {12294,}, 0, 1},
-			{"ability", "threat", 0.21, {23881,}, 0, 2},
+			{"aura_pts_flat", 3, 0.21, {7376,}, 0, 1},
+			{"aura_pts_flat", 4, 0.21, {7376,}, 0, 2},
 	},
 	[12287] = {
 			{"ability", "cost_mod_flat", -10, {6343,}, 0, 0},
@@ -3927,7 +3936,7 @@ sc.talent_effects = {
 			{"wpn_subclass", "phys_crit", 0.03, {67}, 40, 0},
 	},
 	[12789] = {
-			{"by_school", "threat", 0.14999999, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 5, 0.14999999, {7376,}, 0, 0},
 			{"aura_pts_flat", -1, 0.015, {45471,}, 0, 1},
 	},
 	[35446] = {
@@ -4013,8 +4022,8 @@ sc.talent_effects = {
 			{"wpn_subclass", "phys_crit", 0.02, {67}, 40, 0},
 	},
 	[12676] = {
-			{"ability", "threat", 0.42, {12294,}, 0, 1},
-			{"ability", "threat", 0.42, {23881,}, 0, 2},
+			{"aura_pts_flat", 3, 0.42, {7376,}, 0, 1},
+			{"aura_pts_flat", 4, 0.42, {7376,}, 0, 2},
 	},
 	[29140] = {
 			{"by_attr", "stat_mod", 0.01, {3,}, 32, 0},
@@ -4098,7 +4107,7 @@ sc.talent_effects = {
 			{"by_attr", "stat_mod", 0.099999994, {1,}, 32, 1},
 	},
 	[12303] = {
-			{"by_school", "threat", 0.049999997, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 5, 0.049999997, {7376,}, 0, 0},
 			{"aura_pts_flat", -1, 0.005, {45471,}, 0, 1},
 	},
 	[29787] = {
@@ -4162,8 +4171,8 @@ sc.talent_effects = {
 			{"wpn_subclass", "phys_crit", 0.04, {67}, 40, 0},
 	},
 	[12677] = {
-			{"ability", "threat", 0.63, {12294,}, 0, 1},
-			{"ability", "threat", 0.63, {23881,}, 0, 2},
+			{"aura_pts_flat", 3, 0.63, {7376,}, 0, 1},
+			{"aura_pts_flat", 4, 0.63, {7376,}, 0, 2},
 	},
 	[29143] = {
 			{"by_attr", "stat_mod", 0.02, {3,}, 32, 0},
@@ -4199,7 +4208,7 @@ sc.talent_effects = {
 			{"ability", "base_mod_ot", 0.16, {1160,}, 0, 0},
 	},
 	[12788] = {
-			{"by_school", "threat", 0.099999994, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 5, 0.099999994, {7376,}, 0, 0},
 			{"aura_pts_flat", -1, 0.01, {45471,}, 0, 1},
 	},
 	[12856] = {
@@ -6848,14 +6857,17 @@ sc.shapeshift_passives = {
 			{"raw", "player_vuln_phys", -0.099999994, nil, 1, 0},
 			{"by_school", "dmg_mod", -0.099999994, {1,2,3,4,5,6,7,}, 1, 1},
 			{"raw", "phys_mod", -0.099999994, nil, 1, 1},
-			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 0, 2},
+			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 1, 2},
+			{"ability", "threat", 0, {12294,}, 0, 3},
+			{"ability", "threat", 0, {23881,}, 0, 4},
+			{"by_school", "threat", 0, {1,2,3,4,5,6,7,}, 1, 5},
 	},
 	[21156] = {
-			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[7381] = {
 			{"raw", "phys_crit", 0.03, nil, 32, 0},
 			{"raw", "player_vuln_phys", 0.099999994, nil, 1, 1},
-			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 0, 2},
+			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 1, 2},
 	},
 };

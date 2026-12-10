@@ -10,6 +10,21 @@ sc.equippable_armors_mask = 7;
 sc.lookups = {
 };
 sc.dummies = {
+	[14113] = {{2, 2, 0},},
+	[14114] = {{4, 4, 0},},
+	[14115] = {{6, 6, 0},},
+	[14116] = {{8, 8, 0},},
+	[14117] = {{10, 10, 0},},
+	[14181] = {{25, 25, 0},},
+	[31244] = {{40, 40, 0},{10, 10, 1},},
+	[31245] = {{80, 80, 0},{20, 20, 1},},
+	[35542] = {{3, 3, 0},},
+};
+sc.dummy_values = {
+	relentless_strikes_energy = 25,
+	improved_poisons_chance = {2,4,6,8,10,},
+	quick_recovery_pct = {40,80,},
+	combat_potency_energy = 3,
 };
 sc.spells = {
 	[8676] = {
@@ -864,7 +879,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -1050,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -1799,7 +1814,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -390,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -2772,7 +2787,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -600,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -2855,7 +2870,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -800,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -2914,7 +2929,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -150,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3275,7 +3290,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -240,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3558,6 +3573,8 @@ sc.talent_effects = {
 	},
 	[14082] = {
 			{"ability", "cost_mod_flat", -10, {703,}, 0, 0},
+			{"ability", "thp_based_vuln_mod", 0.09999999, {53,14251,14278,1752,1776,8676,1766,26679,32645,1329,16511,2098,}, 1, 1},
+			{"ability", "thp_based_vuln_mod", 0.09999999, {703,1943,}, 1, 2},
 	},
 	[14139] = {
 			{"raw", "phys_crit", 0.02, nil, 32, 0},
@@ -3606,7 +3623,7 @@ sc.talent_effects = {
 			{"wpn_subclass", "phys_crit_mod", 0.04, {16}, 8, 1},
 	},
 	[31226] = {
-			{"ability", "hit", 0.049999997, {13220,26786,2835,}, 0, 0},
+			{"ability", "hit", 0.049999997, {8680,27189,8689,13220,26890,13223,11337,26786,11336,8685,13224,2835,26688,11335,13222,13218,}, 0, 0},
 	},
 	[13844] = {
 			{"wpn_subclass", "phys_hit", 0.04, {368796}, 8, 0},
@@ -3661,7 +3678,7 @@ sc.talent_effects = {
 			{"raw", "phys_crit", 0.049999997, nil, 32, 0},
 	},
 	[16720] = {
-			{"ability", "effect_mod", 0.19999999, {13220,26786,32645,}, 0, 0},
+			{"ability", "effect_mod", 0.19999999, {8680,27189,8689,13220,26890,13223,11337,26786,32645,11336,8685,13224,26688,11335,13222,13218,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.19999999, {2835,}, 0, 1},
 	},
 	[31384] = {
@@ -3689,7 +3706,7 @@ sc.talent_effects = {
 			{"raw", "offhand_mod", 0.39999998, nil, 0, 0},
 	},
 	[16515] = {
-			{"ability", "effect_mod", 0.12, {13220,26786,32645,}, 0, 0},
+			{"ability", "effect_mod", 0.12, {8680,27189,8689,13220,26890,13223,11337,26786,32645,11336,8685,13224,26688,11335,13222,13218,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.12, {2835,}, 0, 1},
 	},
 	[30892] = {
@@ -3717,7 +3734,7 @@ sc.talent_effects = {
 			{"aura_pts_flat", -1, 0.06, {408,8643,}, 0, 0},
 	},
 	[16514] = {
-			{"ability", "effect_mod", 0.08, {13220,26786,32645,}, 0, 0},
+			{"ability", "effect_mod", 0.08, {8680,27189,8689,13220,26890,13223,11337,26786,32645,11336,8685,13224,26688,11335,13222,13218,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.08, {2835,}, 0, 1},
 	},
 	[13713] = {
@@ -3728,14 +3745,14 @@ sc.talent_effects = {
 			{"ability", "effect_mod_ot", 0.04, {703,}, 0, 1},
 	},
 	[16513] = {
-			{"ability", "effect_mod", 0.04, {13220,26786,32645,}, 0, 0},
+			{"ability", "effect_mod", 0.04, {8680,27189,8689,13220,26890,13223,11337,26786,32645,11336,8685,13224,26688,11335,13222,13218,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.04, {2835,}, 0, 1},
 	},
 	[30919] = {
 			{"raw", "expertise", 0.012499999, nil, 2, 0},
 	},
 	[16719] = {
-			{"ability", "effect_mod", 0.16, {13220,26786,32645,}, 0, 0},
+			{"ability", "effect_mod", 0.16, {8680,27189,8689,13220,26890,13223,11337,26786,32645,11336,8685,13224,26688,11335,13222,13218,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.16, {2835,}, 0, 1},
 	},
 	[31216] = {
@@ -3798,6 +3815,8 @@ sc.talent_effects = {
 	},
 	[14083] = {
 			{"ability", "cost_mod_flat", -20, {703,}, 0, 0},
+			{"ability", "thp_based_vuln_mod", 0.19999997, {53,14251,14278,1752,1776,8676,1766,26679,32645,1329,16511,2098,}, 1, 1},
+			{"ability", "thp_based_vuln_mod", 0.19999997, {703,1943,}, 1, 2},
 	},
 	[30920] = {
 			{"raw", "expertise", 0.024999999, nil, 2, 0},
@@ -3849,7 +3868,7 @@ sc.talent_effects = {
 			{"ability", "extra_dur_flat", 1, {1776,}, 0, 0},
 	},
 	[31227] = {
-			{"ability", "hit", 0.099999994, {13220,26786,2835,}, 0, 0},
+			{"ability", "hit", 0.099999994, {8680,27189,8689,13220,26890,13223,11337,26786,11336,8685,13224,2835,26688,11335,13222,13218,}, 0, 0},
 	},
 	[31380] = {
 			{"raw", "player_vuln_phys", -0.01, nil, 1, 0},
@@ -4010,6 +4029,7 @@ sc.class_buffs = {
 			{"raw", "cast_haste", -0.5, nil, 1, 1},
 	},
 	[23726] = {
+			{"ability", "effect_mod_flat", 65, {8680,8689,26890,11337,11336,8685,11335,}, 0, 0},
 			{"ability", "effect_mod_ot_flat", 22, {2835,}, 0, 1},
 	},
 	[42094] = {
@@ -6809,7 +6829,7 @@ local passives = {
 			{"ability", "effect_mod", 0.01, {703,8676,}, 0, 0},
 	},
 	[21184] = {
-			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[27099] = {
 			{"ability", "effect_mod", 0.049999997, {703,8676,}, 0, 0},

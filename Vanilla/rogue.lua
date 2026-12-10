@@ -10,6 +10,16 @@ sc.equippable_armors_mask = 7;
 sc.lookups = {
 };
 sc.dummies = {
+	[14113] = {{2, 2, 0},},
+	[14114] = {{4, 4, 0},},
+	[14115] = {{6, 6, 0},},
+	[14116] = {{8, 8, 0},},
+	[14117] = {{10, 10, 0},},
+	[14181] = {{25, 25, 0},},
+};
+sc.dummy_values = {
+	relentless_strikes_energy = 25,
+	improved_poisons_chance = {2,4,6,8,10,},
 };
 sc.spells = {
 	[8676] = {
@@ -1853,7 +1863,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -390,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -2952,7 +2962,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -600,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3025,7 +3035,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -800,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3095,7 +3105,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -150,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3537,7 +3547,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -240,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3930,7 +3940,7 @@ sc.talent_effects = {
 			{"raw", "phys_crit", 0.049999997, nil, 32, 0},
 	},
 	[16720] = {
-			{"ability", "effect_mod", 0.19999999, {2835,399963,}, 0, 0},
+			{"ability", "effect_mod", 0.19999999, {8680,8689,11337,11336,8685,2835,11335,399963,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.19999999, {2835,}, 0, 1},
 	},
 	[13801] = {
@@ -3955,7 +3965,7 @@ sc.talent_effects = {
 			{"raw", "offhand_mod", 0.39999998, nil, 0, 0},
 	},
 	[16515] = {
-			{"ability", "effect_mod", 0.12, {2835,399963,}, 0, 0},
+			{"ability", "effect_mod", 0.12, {8680,8689,11337,11336,8685,2835,11335,399963,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.12, {2835,}, 0, 1},
 	},
 	[30892] = {
@@ -3980,7 +3990,7 @@ sc.talent_effects = {
 			{"aura_pts_flat", -1, 0.06, {408,8643,}, 0, 0},
 	},
 	[16514] = {
-			{"ability", "effect_mod", 0.08, {2835,399963,}, 0, 0},
+			{"ability", "effect_mod", 0.08, {8680,8689,11337,11336,8685,2835,11335,399963,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.08, {2835,}, 0, 1},
 	},
 	[13713] = {
@@ -3991,7 +4001,7 @@ sc.talent_effects = {
 			{"ability", "effect_mod_ot", 0.04, {703,462724,}, 0, 1},
 	},
 	[16513] = {
-			{"ability", "effect_mod", 0.04, {399963,}, 0, 0},
+			{"ability", "effect_mod", 0.04, {8680,8689,11337,11336,8685,11335,399963,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.04, {2835,}, 0, 1},
 	},
 	[30919] = {
@@ -4000,7 +4010,7 @@ sc.talent_effects = {
 			{"wpn_subclass", "skill_flat", 3, {8192}, 10, 2},
 	},
 	[16719] = {
-			{"ability", "effect_mod", 0.16, {2835,399963,}, 0, 0},
+			{"ability", "effect_mod", 0.16, {8680,8689,11337,11336,8685,2835,11335,399963,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.16, {2835,}, 0, 1},
 	},
 	[13706] = {
@@ -4346,7 +4356,7 @@ sc.class_buffs = {
 };
 local class_hostile_buffs = {
 	[432275] = {
-			{"ability", "vuln_mod", 0.14999999, {703,53,2764,399956,399986,14251,462718,14278,1752,398196,462724,399985,1776,8676,1766,436564,1966,400009,5171,424919,2835,409240,412096,16511,424785,1943,399963,2098,462709,}, 5, 0},
+			{"ability", "vuln_mod", 0.14999999, {703,53,2764,399956,8680,14251,399986,462718,14278,1752,8689,398196,462724,399985,1776,8676,1766,11337,1966,400009,5171,436564,424919,11336,8685,2835,409240,412096,11335,16511,424785,1943,399963,2098,462709,}, 5, 0},
 	},
 	[8649] = {
 			{"by_school", "target_res_flat", 0, {1,}, 0, 0},
@@ -7820,7 +7830,7 @@ local set_effects = {
 			{"ability", "cost_mod_flat", -10, {5171,}, 0, 0},
 	},
 	[1219260] = {
-			{"ability", "effect_mod", 0.19999999, {462718,8676,}, 0, 0},
+			{"ability", "effect_mod", 0.19999999, {8680,462718,8689,8676,11337,11336,8685,11335,}, 0, 0},
 			{"ability", "effect_mod", 0.099999994, {53,462709,}, 0, 2},
 	},
 	[1226956] = {
@@ -7853,7 +7863,7 @@ local set_effects = {
 			{"aura_pts_flat", 1, 0.19999999, {400015,}, 0, 0},
 	},
 	[457339] = {
-			{"ability", "crit_mod", 1, {2835,}, 0, 0},
+			{"ability", "crit_mod", 1, {8680,8689,11337,11336,8685,2835,11335,}, 0, 0},
 	},
 	[1213713] = {
 			{"ability", "effect_mod", 0.19999999, {399956,424785,}, 0, 0},
@@ -7880,7 +7890,7 @@ local enchant_effects = {
 	},
 	[400014] = {
 			{"aura_pts_flat", 2, -0.19999999, {400012,}, 0, 0},
-			{"by_school", "threat", 1.65, {1,2,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", 1.65, {1,2,3,4,5,6,7,}, 1, 1},
 			{"raw", "attacker_melee_crit", -0.06, nil, 0, 2},
 			{"ability", "threat", 0.5, {399986,}, 0, 8},
 			{"by_school", "dmg_mod", -0.19999999, {1,2,3,4,5,6,7,}, 1, 9},
@@ -7893,7 +7903,7 @@ local enchant_effects = {
 			{"aura_pts_flat", 1, 0.19999999, {400015,}, 0, 0},
 	},
 	[457339] = {
-			{"ability", "crit_mod", 1, {2835,}, 0, 0},
+			{"ability", "crit_mod", 1, {8680,8689,11337,11336,8685,2835,11335,}, 0, 0},
 	},
 	[1213713] = {
 			{"ability", "effect_mod", 0.19999999, {399956,424785,}, 0, 0},
@@ -7936,7 +7946,7 @@ local enchants = {
 for k, v in pairs(enchants) do sc.enchants[k] = v; end
 local passives = {
 	[21184] = {
-			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 };
 for k, v in pairs(passives) do sc.passives[k] = v; end

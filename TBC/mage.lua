@@ -11,6 +11,8 @@ sc.lookups = {
 };
 sc.dummies = {
 };
+sc.dummy_values = {
+};
 sc.spells = {
 	[10201] = {
 		direct = {
@@ -5705,6 +5707,7 @@ sc.talent_effects = {
 			{"ability", "crit_mod", 0.59999996, {30455,24530,116,122,10,120,}, 0, 0},
 	},
 	[31678] = {
+			{"raw", "attacker_melee_hit", -0.049999997, nil, 0, 0},
 			{"by_school", "dmg_mod", 0.049999997, {5,}, 1, 2},
 	},
 	[34296] = {
@@ -5718,6 +5721,7 @@ sc.talent_effects = {
 			{"aura_pts_flat", 1, 0.19999999, {12536,}, 0, 0},
 	},
 	[31674] = {
+			{"raw", "attacker_melee_hit", -0.01, nil, 0, 0},
 			{"by_school", "dmg_mod", 0.01, {5,}, 1, 2},
 	},
 	[31658] = {
@@ -5727,7 +5731,7 @@ sc.talent_effects = {
 			{"ability", "effect_mod", 0.25, {120,}, 0, 0},
 	},
 	[12592] = {
-			{"by_school", "threat", -0.39999998, {7,}, 0, 0},
+			{"by_school", "threat", -0.39999998, {7,}, 1, 0},
 			{"by_school", "pierce_flat", -10, {2,3,4,5,6,7,}, 0, 1},
 	},
 	[12841] = {
@@ -5753,7 +5757,7 @@ sc.talent_effects = {
 	},
 	[12518] = {
 			{"ability", "cost_mod", -0.099999994, {11426,30455,24530,116,122,10,120,6143,}, 0, 0},
-			{"by_school", "threat", -0.07, {5,}, 0, 1},
+			{"by_school", "threat", -0.07, {5,}, 1, 1},
 	},
 	[12952] = {
 			{"ability", "effect_mod", 0.04, {30455,24530,116,122,10,120,}, 0, 0},
@@ -5829,7 +5833,7 @@ sc.talent_effects = {
 	},
 	[11160] = {
 			{"ability", "cost_mod", -0.049999997, {11426,30455,24530,116,122,10,120,6143,}, 0, 0},
-			{"by_school", "threat", -0.04, {5,}, 0, 1},
+			{"by_school", "threat", -0.04, {5,}, 1, 1},
 	},
 	[12349] = {
 			{"ability", "crit", 0.099999994, {2120,}, 0, 0},
@@ -5850,7 +5854,7 @@ sc.talent_effects = {
 	},
 	[12519] = {
 			{"ability", "cost_mod", -0.14999999, {11426,30455,24530,116,122,10,120,6143,}, 0, 0},
-			{"by_school", "threat", -0.099999994, {5,}, 0, 1},
+			{"by_school", "threat", -0.099999994, {5,}, 1, 1},
 	},
 	[31657] = {
 			{"ability", "coef_mod_flat", 0.06, {133,}, 0, 0},
@@ -5866,7 +5870,7 @@ sc.talent_effects = {
 			{"ability", "crit", 0.04, {116,}, 0, 1},
 	},
 	[12351] = {
-			{"by_school", "threat", -0.099999994, {3,}, 0, 1},
+			{"by_school", "threat", -0.099999994, {3,}, 1, 1},
 	},
 	[12672] = {
 			{"ability", "crit_mod", 0.39999998, {30455,24530,116,122,10,120,}, 0, 0},
@@ -5892,6 +5896,7 @@ sc.talent_effects = {
 			{"ability", "crit", 0.02, {116,}, 0, 1},
 	},
 	[31675] = {
+			{"raw", "attacker_melee_hit", -0.02, nil, 0, 0},
 			{"by_school", "dmg_mod", 0.02, {5,}, 1, 2},
 	},
 	[31640] = {
@@ -5961,7 +5966,7 @@ sc.talent_effects = {
 			{"by_school", "crit", 0.02, {3,}, 32, 0},
 	},
 	[11083] = {
-			{"by_school", "threat", -0.049999997, {3,}, 0, 1},
+			{"by_school", "threat", -0.049999997, {3,}, 1, 1},
 	},
 	[15053] = {
 			{"ability", "crit_mod", 1, {30455,24530,116,122,10,120,}, 0, 0},
@@ -5977,6 +5982,7 @@ sc.talent_effects = {
 			{"ability", "hit", 0.099999994, {5143,2139,1449,475,30451,}, 0, 0},
 	},
 	[31677] = {
+			{"raw", "attacker_melee_hit", -0.04, nil, 0, 0},
 			{"by_school", "dmg_mod", 0.04, {5,}, 1, 2},
 	},
 	[31659] = {
@@ -6012,7 +6018,7 @@ sc.talent_effects = {
 			{"by_school", "res_flat", 2, {3,4,5,6,7,}, 2, 1},
 	},
 	[11210] = {
-			{"by_school", "threat", -0.19999999, {7,}, 0, 0},
+			{"by_school", "threat", -0.19999999, {7,}, 1, 0},
 			{"by_school", "pierce_flat", -5, {2,3,4,5,6,7,}, 0, 1},
 	},
 	[31574] = {
@@ -6025,6 +6031,7 @@ sc.talent_effects = {
 			{"by_attr", "sd_of_stat_pct", 0.25, {4,}, 32, 0},
 	},
 	[31676] = {
+			{"raw", "attacker_melee_hit", -0.03, nil, 0, 0},
 			{"by_school", "dmg_mod", 0.03, {5,}, 1, 2},
 	},
 	[31679] = {
@@ -6219,6 +6226,9 @@ sc.class_buffs = {
 	[31257] = {
 			{"raw", "melee_haste", -0.25, nil, 33, 0},
 	},
+	[46989] = {
+			{"raw", "attacker_melee_hit", -0.25, nil, 0, 0},
+	},
 	[30482] = {
 			{"by_school", "crit", 0.03, {1,2,3,4,5,6,7,}, 32, 2},
 	},
@@ -6317,13 +6327,13 @@ sc.class_buffs = {
 			{"ability", "cast_haste", 0.099999994, {30451,}, 1, 1},
 	},
 	[28762] = {
-			{"by_school", "threat", -1, {2,3,4,5,6,7,}, 64, 0},
+			{"by_school", "threat", -0.9999, {2,3,4,5,6,7,}, 65, 0},
 	},
 	[12531] = {
 			{"raw", "melee_haste", -0.42999998, nil, 33, 0},
 	},
 	[34426] = {
-			{"by_school", "threat", -1, {1,2,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", -0.9999, {1,2,3,4,5,6,7,}, 1, 1},
 	},
 	[29718] = {
 			{"by_school", "res_flat", 200, {2,3,4,5,6,7,}, 2, 0},
@@ -6339,6 +6349,9 @@ sc.class_buffs = {
 	},
 	[7300] = {
 			{"by_school", "res_flat", 110, {1,}, 2, 0},
+	},
+	[47000] = {
+			{"raw", "attacker_melee_hit", -0.13, nil, 0, 0},
 	},
 	[36881] = {
 			{"by_school", "res_flat", 2000, {1,}, 2, 0},
@@ -6534,6 +6547,8 @@ local class_aura_info = {
 	[39235] = {dur = 1800},
 	[41478] = {dur = 300},
 	[46745] = {dur = 8},
+	[46989] = {dur = 4},
+	[47000] = {dur = 4},
 };
 for k, v in pairs(class_aura_info) do sc.aura_info[k] = v; end
 local set_items = {

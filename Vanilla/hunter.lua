@@ -11,6 +11,8 @@ sc.lookups = {
 };
 sc.dummies = {
 };
+sc.dummy_values = {
+};
 sc.pet_families = {1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 20, 21, 24, 25, 26, 27, 312, };
 sc.spells = {
 	[24562] = {
@@ -55,7 +57,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -405,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 150,
@@ -172,7 +174,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -839,7 +841,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -140,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 50,
@@ -1497,7 +1499,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -2876,7 +2878,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3997,7 +3999,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -5294,7 +5296,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -280,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 100,

@@ -147,7 +147,7 @@ sc.player_buffs = {
 			{"raw", "block_value_flat", 186, nil, 2, 0},
 	},
 	[25909] = {
-			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[25768] = {
 			{"by_school", "pierce_flat", -50, {2,3,4,5,6,7,}, 0, 0},
@@ -890,7 +890,7 @@ sc.player_buffs = {
 			{"raw", "cast_haste", -0.35, nil, 1, 0},
 	},
 	[28862] = {
-			{"by_school", "threat", -0.35, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.35, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[3443] = {
 			{"raw", "melee_haste", 0.35, nil, 33, 0},
@@ -1358,7 +1358,7 @@ sc.player_buffs = {
 			{"raw", "ap_flat", -21, nil, 2, 0},
 	},
 	[23829] = {
-			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[33254] = {
 			{"by_attr", "stat_flat", 20, {3,}, 2, 0},
@@ -1457,6 +1457,9 @@ sc.player_buffs = {
 			{"raw", "ap_flat", 6, nil, 2, 0, nil, nil, 4, 1, 70},
 			{"by_school", "sp_dmg_flat", 5, {1,2,3,4,5,6,7,}, 2, 1, nil, nil, 2, 1, 70},
 			{"raw", "healing_power_flat", 5, nil, 2, 2, nil, nil, 2, 1, 70},
+	},
+	[46989] = {
+			{"raw", "attacker_melee_hit", -0.25, nil, 0, 0},
 	},
 	[20005] = {
 			{"raw", "melee_haste", -0.25, nil, 33, 0},
@@ -1663,7 +1666,7 @@ sc.player_buffs = {
 			{"raw", "ap_flat", 600, nil, 2, 1},
 	},
 	[26400] = {
-			{"by_school", "threat", -0.7, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.7, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[43710] = {
 			{"raw", "healing_power_flat", 396, nil, 2, 0},
@@ -1710,7 +1713,7 @@ sc.player_buffs = {
 			{"raw", "mp5_flat", 50, nil, 64, 1},
 	},
 	[23827] = {
-			{"by_school", "threat", -0.12, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.12, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[40935] = {
 			{"raw", "res_phys_mod", -1, nil, 32, 0},
@@ -2030,7 +2033,7 @@ sc.player_buffs = {
 			{"by_school", "sp_dmg_flat", 220, {1,2,3,4,5,6,7,}, 2, 0},
 	},
 	[23759] = {
-			{"by_school", "threat", -0.04, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.04, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[40724] = {
 			{"raw", "ap_flat", 216, nil, 2, 0},
@@ -2618,7 +2621,7 @@ sc.player_buffs = {
 			{"by_school", "sp_dmg_flat", 70, {1,2,3,4,5,6,7,}, 2, 0},
 	},
 	[25780] = {
-			{"by_school", "threat", 0.59999996, {2,}, 0, 0},
+			{"by_school", "threat", 0.59999996, {2,}, 1, 0},
 			{"raw", "player_vuln_phys", 0, nil, 1, 1},
 	},
 	[3356] = {
@@ -4313,7 +4316,7 @@ sc.player_buffs = {
 			{"raw", "mp5_flat", 42.5, nil, 0, 0},
 	},
 	[23826] = {
-			{"by_school", "threat", -0.08, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.08, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[27652] = {
 			{"by_school", "res_flat", 15, {3,4,5,6,7,}, 2, 0},
@@ -4636,6 +4639,10 @@ sc.player_buffs = {
 	[12176] = {
 			{"by_attr", "stat_flat", 16, {4,}, 2, 0},
 	},
+	[25228] = {
+			{"by_school", "dmg_mod", 0.049999997, {1,2,3,4,5,6,7,}, 1, 0},
+			{"raw", "phys_mod", 0.049999997, nil, 1, 0},
+	},
 	[24659] = {
 			{"by_school", "sp_dmg_flat", 17, {1,2,3,4,5,6,7,}, 2, 0},
 			{"raw", "healing_power_flat", 34, nil, 2, 1},
@@ -4718,7 +4725,7 @@ sc.player_buffs = {
 			{"raw", "player_vuln_phys", 0.5, nil, 1, 1},
 	},
 	[28762] = {
-			{"by_school", "threat", -1, {2,3,4,5,6,7,}, 64, 0},
+			{"by_school", "threat", -0.9999, {2,3,4,5,6,7,}, 65, 0},
 	},
 	[37529] = {
 			{"raw", "ap_flat", 100, nil, 66, 0},
@@ -4919,7 +4926,7 @@ sc.player_buffs = {
 			{"by_school", "spell_hit", -0.14999999, {1,2,3,4,5,6,7,}, 2, 1},
 	},
 	[34426] = {
-			{"by_school", "threat", -1, {1,2,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", -0.9999, {1,2,3,4,5,6,7,}, 1, 1},
 	},
 	[17540] = {
 			{"by_school", "res_flat", 2000, {1,}, 2, 0},
@@ -5686,6 +5693,9 @@ sc.player_buffs = {
 	[19251] = {
 			{"raw", "phys_dmg_flat", -7, nil, 0, 1},
 	},
+	[47000] = {
+			{"raw", "attacker_melee_hit", -0.13, nil, 0, 0},
+	},
 	[38864] = {
 			{"by_attr", "stat_flat", -5, {1,}, 2, 0},
 			{"by_attr", "stat_flat", -5, {3,}, 2, 1},
@@ -6177,7 +6187,7 @@ sc.player_buffs = {
 			{"raw", "block_value_flat", 100, nil, 66, 0},
 	},
 	[1038] = {
-			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[46391] = {
 			{"by_school", "dmg_mod", 0.25, {1,2,3,4,5,6,7,}, 1, 0},
@@ -6294,7 +6304,7 @@ sc.player_buffs = {
 			{"raw", "melee_haste", -0.59999996, nil, 33, 1},
 	},
 	[25895] = {
-			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[32108] = {
 			{"by_school", "sp_dmg_flat", 92, {1,2,3,4,5,6,7,}, 2, 0},
@@ -6925,7 +6935,7 @@ sc.player_buffs = {
 			{"by_school", "res_flat", -200, {1,}, 2, 0},
 	},
 	[23828] = {
-			{"by_school", "threat", -0.16, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.16, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[7353] = {
 			{"by_attr", "stat_flat", 4, {5,}, 2, 0},
@@ -7227,7 +7237,7 @@ sc.player_buffs = {
 			{"raw", "hp_mod", 0.19999999, nil, 32, 0},
 	},
 	[36886] = {
-			{"by_school", "threat", 5, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", 5, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[44111] = {
 			{"raw", "mp5_flat", 249, nil, 0, 0},
@@ -7428,6 +7438,9 @@ sc.player_buffs = {
 			{"raw", "melee_haste", -1, nil, 33, 1},
 			{"raw", "melee_haste", -1, nil, 33, 1},
 	},
+	[35346] = {
+			{"raw", "attacker_melee_hit", -0.5, nil, 64, 2},
+	},
 	[6468] = {
 			{"raw", "melee_haste", 0.5, nil, 33, 0},
 	},
@@ -7501,6 +7514,9 @@ sc.player_buffs = {
 	[11722] = {
 			{"by_school", "res_flat", -75, {3,5,6,7,}, 2, 0},
 	},
+	[2651] = {
+			{"raw", "attacker_melee_hit", -0.19999999, nil, 0, 0},
+	},
 	[32305] = {
 			{"by_school", "res_flat", -50, {4,}, 2, 1},
 	},
@@ -7572,6 +7588,7 @@ sc.hostile_buffs = {
 	},
 	[16857] = {
 			{"by_school", "target_res_flat", -175, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[7301] = {
 			{"by_school", "target_res_flat", 200, {1,}, 0, 0},
@@ -7817,6 +7834,8 @@ sc.hostile_buffs = {
 	},
 	[20301] = {
 			{"by_school", "sp_dmg_flat", 92, {2,}, 0, 0},
+			{"by_school", "crit_forced", 0, {2,3,4,5,6,7,}, 0, 1},
+			{"raw", "phys_crit_forced", 0, nil, 0, 1},
 	},
 	[23577] = {
 			{"raw", "rap_flat", 450, nil, 0, 0},
@@ -8081,6 +8100,8 @@ sc.hostile_buffs = {
 	},
 	[27159] = {
 			{"by_school", "sp_dmg_flat", 219, {2,}, 0, 0},
+			{"by_school", "crit_forced", 0, {2,3,4,5,6,7,}, 0, 1},
+			{"raw", "phys_crit_forced", 0, nil, 0, 1},
 	},
 	[22782] = {
 			{"by_school", "target_res_flat", 10, {2,3,4,5,6,7,}, 0, 0},
@@ -8140,6 +8161,7 @@ sc.hostile_buffs = {
 	},
 	[17392] = {
 			{"by_school", "target_res_flat", -505, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[27130] = {
 			{"by_school", "sp_dmg_flat", 90, {1,2,3,4,5,6,7,}, 0, 0},
@@ -8226,9 +8248,12 @@ sc.hostile_buffs = {
 	},
 	[770] = {
 			{"by_school", "target_res_flat", -175, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[21183] = {
 			{"by_school", "sp_dmg_flat", 23, {2,}, 0, 0},
+			{"by_school", "crit_forced", 0, {2,3,4,5,6,7,}, 0, 1},
+			{"raw", "phys_crit_forced", 0, nil, 0, 1},
 	},
 	[5413] = {
 			{"by_school", "target_res_flat", -3, {4,}, 0, 0, nil, nil, -0.7, 1, 60},
@@ -8506,6 +8531,7 @@ sc.hostile_buffs = {
 	},
 	[17391] = {
 			{"by_school", "target_res_flat", -395, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[27543] = {
 			{"raw", "vuln_phys", -0.5, nil, 1, 1},
@@ -8675,6 +8701,7 @@ sc.hostile_buffs = {
 	},
 	[17390] = {
 			{"by_school", "target_res_flat", -285, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[38742] = {
 			{"by_school", "target_res_flat", -200, {2,3,4,5,6,7,}, 0, 1},
@@ -8964,6 +8991,7 @@ sc.hostile_buffs = {
 	},
 	[26993] = {
 			{"by_school", "target_res_flat", -610, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[35331] = {
 			{"by_school", "vuln_mod", -0.099999994, {1,2,3,4,5,6,7,}, 1, 1},
@@ -9012,6 +9040,7 @@ sc.hostile_buffs = {
 	},
 	[778] = {
 			{"by_school", "target_res_flat", -285, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[7386] = {
 			{"by_school", "target_res_flat", -90, {1,}, 0, 0},
@@ -9177,6 +9206,8 @@ sc.hostile_buffs = {
 	},
 	[20188] = {
 			{"by_school", "sp_dmg_flat", 35, {2,}, 0, 0},
+			{"by_school", "crit_forced", 0, {2,3,4,5,6,7,}, 0, 1},
+			{"raw", "phys_crit_forced", 0, nil, 0, 1},
 	},
 	[36881] = {
 			{"by_school", "target_res_flat", 2000, {1,}, 0, 0},
@@ -9187,6 +9218,7 @@ sc.hostile_buffs = {
 	},
 	[27011] = {
 			{"by_school", "target_res_flat", -610, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[22693] = {
 			{"by_school", "target_res_flat", 10000, {1,}, 0, 0},
@@ -9270,6 +9302,8 @@ sc.hostile_buffs = {
 	},
 	[20302] = {
 			{"by_school", "sp_dmg_flat", 127, {2,}, 0, 0},
+			{"by_school", "crit_forced", 0, {2,3,4,5,6,7,}, 0, 1},
+			{"raw", "phys_crit_forced", 0, nil, 0, 1},
 	},
 	[34336] = {
 			{"by_school", "vuln_mod", -0.75, {2,}, 1, 0},
@@ -9364,6 +9398,8 @@ sc.hostile_buffs = {
 	},
 	[20300] = {
 			{"by_school", "sp_dmg_flat", 58, {2,}, 0, 0},
+			{"by_school", "crit_forced", 0, {2,3,4,5,6,7,}, 0, 1},
+			{"raw", "phys_crit_forced", 0, nil, 0, 1},
 	},
 	[25163] = {
 			{"by_school", "target_res_flat", -20, {2,3,4,5,6,7,}, 0, 0},
@@ -9454,6 +9490,8 @@ sc.hostile_buffs = {
 	},
 	[20303] = {
 			{"by_school", "sp_dmg_flat", 161, {2,}, 0, 0},
+			{"by_school", "crit_forced", 0, {2,3,4,5,6,7,}, 0, 1},
+			{"raw", "phys_crit_forced", 0, nil, 0, 1},
 	},
 	[39153] = {
 			{"by_school", "target_res_flat", -25, {6,}, 0, 0},
@@ -9540,6 +9578,7 @@ sc.hostile_buffs = {
 	},
 	[9749] = {
 			{"by_school", "target_res_flat", -395, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[11734] = {
 			{"by_school", "target_res_flat", 480, {1,}, 0, 0},
@@ -9602,6 +9641,7 @@ sc.hostile_buffs = {
 	},
 	[9907] = {
 			{"by_school", "target_res_flat", -505, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[38089] = {
 			{"by_school", "vuln_mod", 1, {5,}, 1, 0},
@@ -10058,6 +10098,7 @@ sc.aura_info = {
 	[2090] = {dur = 12},
 	[2091] = {dur = 12},
 	[2565] = {dur = 5, charges = 1},
+	[2651] = {dur = 15},
 	[2791] = {dur = 1800},
 	[2825] = {dur = 40},
 	[2943] = {dur = 120},
@@ -10648,6 +10689,7 @@ sc.aura_info = {
 	[35147] = {stacks = 5},
 	[35185] = {stacks = 10},
 	[35231] = {stacks = 10},
+	[35346] = {dur = 4, charges = 1},
 	[35353] = {dur = 10},
 	[35383] = {dur = 20, stacks = 99},
 	[35410] = {stacks = 10},
@@ -10824,6 +10866,8 @@ sc.aura_info = {
 	[46469] = {stacks = 5},
 	[46481] = {stacks = 5},
 	[46745] = {dur = 8},
+	[46989] = {dur = 4},
+	[47000] = {dur = 4},
 	[48889] = {stacks = 4},
 	[48890] = {stacks = 4},
 	[48891] = {stacks = 4},
@@ -23374,7 +23418,7 @@ sc.set_effects = {
 			{"raw", "rap_flat", 40, nil, 2, 1},
 	},
 	[23545] = {
-			{"by_school", "threat", -0.14999999, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.14999999, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[41886] = {
 			{"by_attr", "stat_flat", 20, {3,}, 2, 0},
@@ -26575,7 +26619,7 @@ sc.enchant_effects = {
 			{"by_attr", "stat_flat", 10, {1,}, 2, 0},
 	},
 	[25063] = {
-			{"by_school", "threat", 0.02, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", 0.02, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[14481] = {
 			{"by_attr", "stat_flat", 34, {3,}, 2, 0},
@@ -26591,7 +26635,7 @@ sc.enchant_effects = {
 			{"raw", "resilience_dmg_taken_rating_flat", 12, nil, 2, 0},
 	},
 	[25070] = {
-			{"by_school", "threat", -0.02, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.02, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[21622] = {
 			{"raw", "mp5_flat", 1, nil, 0, 0},
@@ -27355,7 +27399,7 @@ sc.enchant_effects = {
 			{"by_school", "sp_dmg_flat", 27, {7,}, 2, 0},
 	},
 	[32842] = {
-			{"by_school", "threat", -0.02, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.02, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[27980] = {
 			{"by_school", "sp_dmg_flat", 54, {5,}, 2, 0},
@@ -48538,7 +48582,7 @@ sc.procs = {
 	[13897] = {spell = 13897, ppm = 1, assumed = true, triggers = 3, },
 	[20883] = {spell = 20883, ppm = 1, assumed = true, triggers = 3, },
 	[23686] = {spell = 23687, ppm = 1, assumed = true, triggers = 3, },
-	[26890] = {spell = 26890, chance = 0.19999999, triggers = 3, },
+	[26890] = {spell = 26890, poison = true, chance = 0.19999999, triggers = 3, },
 	[10373] = {spell = 10373, ppm = 1, assumed = true, triggers = 3, },
 	[16407] = {spell = 16407, ppm = 1, assumed = true, triggers = 3, },
 	[18833] = {spell = 18833, ppm = 1, assumed = true, triggers = 3, },
@@ -48557,15 +48601,15 @@ sc.procs = {
 	[29633] = {spell = 29644, ppm = 1, assumed = true, triggers = 12, },
 	[705] = {spell = 705, chance = 0.14999999, triggers = 3, },
 	[25583] = {chance = 0.19999999, triggers = 3, extra_attacks = 1, ap = 375, },
-	[11336] = {spell = 11336, chance = 0.19999999, triggers = 3, },
-	[8685] = {spell = 8685, chance = 0.19999999, triggers = 3, },
+	[11336] = {spell = 11336, poison = true, chance = 0.19999999, triggers = 3, },
+	[8685] = {spell = 8685, poison = true, chance = 0.19999999, triggers = 3, },
 	[20918] = {spell = 20424, ppm = 1, assumed = true, icd = 1, triggers = 1, },
 	[16559] = {spell = 16559, ppm = 1, assumed = true, triggers = 3, },
 	[18082] = {spell = 18082, ppm = 1, assumed = true, triggers = 3, },
 	[12812] = {chance = 0.02, icd = 0.5, triggers = 3, extra_attacks = 1, wpn_mask = 384, },
 	[46579] = {spell = 46579, ppm = 1, assumed = true, triggers = 3, },
 	[18112] = {spell = 18112, ppm = 1, assumed = true, triggers = 3, },
-	[11335] = {spell = 11335, chance = 0.19999999, triggers = 3, },
+	[11335] = {spell = 11335, poison = true, chance = 0.19999999, triggers = 3, },
 	[13961] = {chance = 0.02, icd = 0.5, triggers = 3, extra_attacks = 1, wpn_mask = 128, },
 	[21159] = {spell = 21159, ppm = 1, assumed = true, triggers = 3, },
 	[24993] = {spell = 24993, ppm = 1, assumed = true, triggers = 3, },
@@ -48580,7 +48624,7 @@ sc.procs = {
 	[12281] = {chance = 0.01, icd = 0.5, triggers = 3, extra_attacks = 1, wpn_mask = 384, },
 	[20919] = {spell = 20424, ppm = 1, assumed = true, icd = 1, triggers = 1, },
 	[18796] = {spell = 18796, ppm = 1, assumed = true, triggers = 3, },
-	[8680] = {spell = 8680, chance = 0.19999999, triggers = 3, },
+	[8680] = {spell = 8680, poison = true, chance = 0.19999999, triggers = 3, },
 	[18797] = {ppm = 1.5, assumed = true, triggers = 3, extra_attacks = 1, },
 	[18083] = {spell = 18083, ppm = 1, assumed = true, triggers = 3, },
 	[19267] = {spell = 19267, ppm = 1, assumed = true, triggers = 3, },
@@ -48611,7 +48655,7 @@ sc.procs = {
 	[17407] = {spell = 17407, ppm = 1, assumed = true, triggers = 3, },
 	[41989] = {spell = 41990, ppm = 1, assumed = true, triggers = 3, },
 	[29626] = {spell = 29640, ppm = 1, assumed = true, triggers = 12, },
-	[26688] = {spell = 26688, chance = 0.19999999, triggers = 3, },
+	[26688] = {spell = 26688, poison = true, chance = 0.19999999, triggers = 3, },
 	[13527] = {spell = 13527, ppm = 1, assumed = true, triggers = 3, },
 	[10456] = {spell = 10458, ppm = 1, assumed = true, triggers = 3, },
 	[21162] = {spell = 21162, ppm = 1, assumed = true, triggers = 3, },
@@ -48623,21 +48667,21 @@ sc.procs = {
 	[7721] = {spell = 7714, chance = 1, triggers = 3, },
 	[38308] = {ppm = 1.5, assumed = true, triggers = 3, extra_attacks = 1, },
 	[7725] = {spell = 7718, chance = 1, triggers = 3, },
-	[13222] = {spell = 13222, chance = 0.29999998, triggers = 3, },
+	[13222] = {spell = 13222, poison = true, chance = 0.29999998, triggers = 3, },
 	[19268] = {spell = 19268, ppm = 1, assumed = true, triggers = 3, },
 	[21992] = {spell = 21992, ppm = 1, assumed = true, triggers = 3, },
 	[18104] = {spell = 18104, ppm = 1, assumed = true, triggers = 3, },
 	[17933] = {spell = 17933, ppm = 1, assumed = true, triggers = 3, },
 	[13480] = {spell = 13480, ppm = 1, assumed = true, triggers = 3, },
 	[29155] = {spell = 29155, ppm = 1, assumed = true, triggers = 3, },
-	[8689] = {spell = 8689, chance = 0.19999999, triggers = 3, },
-	[13223] = {spell = 13223, chance = 0.29999998, triggers = 3, },
+	[8689] = {spell = 8689, poison = true, chance = 0.19999999, triggers = 3, },
+	[13223] = {spell = 13223, poison = true, chance = 0.29999998, triggers = 3, },
 	[27253] = {spell = 27253, ppm = 1, assumed = true, triggers = 3, },
 	[33756] = {chance = 0.19999999, icd = 3.0000002, triggers = 3, extra_attacks = 2, extra_special = true, ap = 119, ap_per_lvl = 12.8, ap_lvl_min = 40, ap_lvl_max = 48, },
 	[13486] = {spell = 13486, ppm = 1, assumed = true, triggers = 3, },
 	[16413] = {spell = 16413, ppm = 1, assumed = true, triggers = 3, },
 	[18217] = {spell = 18217, ppm = 1, assumed = true, triggers = 3, },
-	[11337] = {spell = 11337, chance = 0.19999999, triggers = 3, },
+	[11337] = {spell = 11337, poison = true, chance = 0.19999999, triggers = 3, },
 	[14106] = {spell = 14106, ppm = 1, assumed = true, triggers = 3, },
 	[16408] = {spell = 16408, ppm = 1, assumed = true, triggers = 3, },
 	[33727] = {chance = 0.19999999, icd = 3.0000002, triggers = 3, extra_attacks = 2, extra_special = true, ap = 445, ap_per_lvl = 15, ap_lvl_min = 68, ap_lvl_max = 76, },
@@ -48646,7 +48690,7 @@ sc.procs = {
 	[21170] = {spell = 21170, ppm = 1, assumed = true, triggers = 3, },
 	[18979] = {spell = 18980, chance = 0.049999997, triggers = 3, },
 	[16433] = {spell = 16433, ppm = 1, assumed = true, triggers = 3, },
-	[13224] = {spell = 13224, chance = 0.29999998, triggers = 3, },
+	[13224] = {spell = 13224, poison = true, chance = 0.29999998, triggers = 3, },
 	[29634] = {spell = 29646, ppm = 1, assumed = true, triggers = 12, },
 	[14126] = {spell = 14126, ppm = 1, assumed = true, triggers = 3, },
 	[24585] = {spell = 24585, ppm = 1, assumed = true, triggers = 3, },
@@ -48674,7 +48718,7 @@ sc.procs = {
 	[7724] = {spell = 7717, chance = 1, triggers = 3, },
 	[20869] = {spell = 20869, ppm = 1, assumed = true, triggers = 3, },
 	[19270] = {spell = 19270, ppm = 1, assumed = true, triggers = 3, },
-	[27189] = {spell = 27189, chance = 0.29999998, triggers = 3, },
+	[27189] = {spell = 27189, poison = true, chance = 0.29999998, triggers = 3, },
 	[13439] = {spell = 13439, ppm = 1, assumed = true, triggers = 3, },
 	[16411] = {spell = 16411, ppm = 1, assumed = true, triggers = 3, },
 	[26693] = {spell = 26693, ppm = 1, assumed = true, triggers = 3, },
@@ -48715,7 +48759,7 @@ sc.procs = {
 	[18107] = {spell = 18107, ppm = 1, assumed = true, triggers = 3, },
 	[21151] = {spell = 21151, ppm = 1, assumed = true, triggers = 3, },
 	[29632] = {spell = 29641, ppm = 1, assumed = true, triggers = 12, },
-	[13218] = {spell = 13218, chance = 0.29999998, triggers = 3, },
+	[13218] = {spell = 13218, poison = true, chance = 0.29999998, triggers = 3, },
 };
 local powers = sc.powers;
 local schools = sc.schools;
@@ -48938,7 +48982,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -50147,7 +50191,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -50171,7 +50215,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -50315,7 +50359,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		periodic = {
 			min = 6,
@@ -50328,7 +50372,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.cant_crit, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.no_attack, comp_flags.bleed),
+			flags = bit.bor(0, comp_flags.cant_crit, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -50871,7 +50915,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51052,7 +51096,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51124,7 +51168,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51196,7 +51240,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51316,7 +51360,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51401,7 +51445,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51761,7 +51805,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51833,7 +51877,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -51929,7 +51973,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -52001,7 +52045,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -52230,7 +52274,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -52435,7 +52479,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -52483,7 +52527,7 @@ sc.proc_spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 0,
@@ -55011,7 +55055,7 @@ sc.passives = {
 			{"by_school", "res_flat", 0, {4,}, 2, 2},
 	},
 	[36591] = {
-			{"by_school", "threat", -0.29999998, {1,}, 0, 1},
+			{"by_school", "threat", -0.29999998, {1,}, 1, 1},
 	},
 	[20582] = {
 			{"raw", "dodge", 0.01, nil, 2, 0},
@@ -55076,7 +55120,7 @@ sc.passives = {
 			{"raw", "hp_flat", 40, nil, 2, 0},
 	},
 	[21184] = {
-			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[24551] = {
 			{"by_school", "res_flat", 240, {1,}, 2, 0},

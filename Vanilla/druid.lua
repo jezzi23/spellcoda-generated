@@ -16,6 +16,13 @@ sc.dummies = {
 	[414677] = {{50, 50, 0},},
 	[1213174] = {{30, 30, 0},},
 	[1213160] = {{50, 50, 0},},
+	[16959] = {{50, 50, 0},},
+};
+sc.dummy_values = {
+	primal_fury_rage = 50,
+	taq_druid_restoration_4p_pct = 50,
+	taq_druid_feral_4p_pct = 30,
+	living_seed_pct = 50,
 };
 sc.spells = {
 	[408247] = {
@@ -2966,7 +2973,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -390,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3531,7 +3538,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -600,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -5581,7 +5588,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -240,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -7254,7 +7261,7 @@ sc.class_buffs = {
 	},
 	[24858] = {
 			{"applies_aura", "shapeshift_passives", 0, {24905,443359,}, 16, 0},
-			{"by_school", "threat", 0, {4,7,}, 0, 3},
+			{"by_school", "threat", 0, {4,7,}, 1, 3},
 	},
 	[25503] = {
 			{"raw", "res_phys_mod", -0.26, nil, 32, 1},
@@ -7469,6 +7476,9 @@ local class_hostile_buffs = {
 	[17390] = {
 			{"by_school", "target_res_flat", -285, {1,}, 0, 0},
 	},
+	[455868] = {
+			{"raw", "phys_hit", 0.01, nil, 0, 0},
+	},
 	[778] = {
 			{"by_school", "target_res_flat", -285, {1,}, 0, 0},
 	},
@@ -7599,6 +7609,7 @@ local class_aura_info = {
 	[437132] = {dur = 12},
 	[442211] = {dur = 30},
 	[447548] = {dur = 10},
+	[455868] = {dur = 40},
 	[456195] = {dur = 20},
 	[460673] = {dur = 15},
 	[467088] = {dur = 15, stacks = 3, charges = 1},
@@ -11192,7 +11203,7 @@ sc.shapeshift_passives = {
 			{"raw", "base_res_phys_mod", 3.6, nil, 32, 0},
 	},
 	[21178] = {
-			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[9635] = {
 			{"raw", "base_res_phys_mod", 3.6, nil, 32, 0},
@@ -11211,6 +11222,6 @@ sc.shapeshift_passives = {
 	},
 	[3025] = {
 			{"raw", "ap_flat", 40, nil, 258, 0, nil, nil, 2, 20, 60},
-			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 1, 1},
 	},
 };

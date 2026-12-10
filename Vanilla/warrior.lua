@@ -10,6 +10,10 @@ sc.equippable_armors_mask = 95;
 sc.lookups = {
 };
 sc.dummies = {
+	[12964] = {{10, 10, 0},},
+};
+sc.dummy_values = {
+	unbridled_wrath_rage = 10,
 };
 sc.spells = {
 	[23925] = {
@@ -3019,7 +3023,7 @@ sc.spells = {
 			per_lvl_sq = 0,
 			jumps = 3,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.applies_mh, comp_flags.normalized_weapon, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.applies_mh, comp_flags.normalized_weapon),
 		},
 		cast_time = 0,
 		cost = 25,
@@ -3425,7 +3429,7 @@ sc.talent_effects = {
 			{"ability", "cost_mod_flat", -10, {461830,6343,}, 0, 0},
 	},
 	[12792] = {
-			{"by_school", "threat", 0.14999999, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 4, 0.14999999, {7376,}, 0, 0},
 	},
 	[20496] = {
 			{"ability", "base_mod", 1.1999999, {845,}, 0, 0},
@@ -3441,7 +3445,7 @@ sc.talent_effects = {
 			{"wpn_subclass", "phys_crit", 0.03, {3}, 40, 0},
 	},
 	[12789] = {
-			{"by_school", "threat", 0.089999996, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 4, 0.089999996, {7376,}, 0, 0},
 	},
 	[12830] = {
 			{"wpn_subclass", "phys_crit", 0.02, {131136}, 40, 0},
@@ -3580,7 +3584,7 @@ sc.talent_effects = {
 			{"raw", "block", 0.04, nil, 2, 0},
 	},
 	[12303] = {
-			{"by_school", "threat", 0.03, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 4, 0.03, {7376,}, 0, 0},
 	},
 	[12950] = {
 			{"ability", "base_mod", 0.79999995, {845,}, 0, 0},
@@ -3670,7 +3674,7 @@ sc.talent_effects = {
 			{"ability", "base_mod_ot", 0.16, {1160,}, 0, 0},
 	},
 	[12788] = {
-			{"by_school", "threat", 0.06, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 4, 0.06, {7376,}, 0, 0},
 	},
 	[12856] = {
 			{"wpn_subclass", "phys_crit", 0.049999997, {173555}, 40, 0},
@@ -3713,7 +3717,7 @@ sc.talent_effects = {
 			{"ability", "cost_mod_flat", -10, {7386,}, 0, 0},
 	},
 	[12791] = {
-			{"by_school", "threat", 0.12, {1,2,3,4,5,6,7,}, 0, 0},
+			{"aura_pts_flat", 4, 0.12, {7376,}, 0, 0},
 	},
 	[12282] = {
 			{"ability", "cost_mod_flat", -10, {78,429765,}, 0, 0},
@@ -7525,15 +7529,16 @@ sc.shapeshift_passives = {
 			{"raw", "player_vuln_phys", -0.099999994, nil, 1, 0},
 			{"by_school", "dmg_mod", -0.099999994, {1,2,3,4,5,6,7,}, 1, 1},
 			{"raw", "phys_mod", -0.099999994, nil, 1, 1},
-			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 0, 2},
+			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 1, 2},
+			{"by_school", "threat", 0, {1,2,3,4,5,6,7,}, 1, 4},
 	},
 	[21156] = {
-			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[7381] = {
 			{"raw", "phys_crit", 0.03, nil, 32, 0},
 			{"raw", "player_vuln_phys", 0.099999994, nil, 1, 1},
-			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 0, 2},
+			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 1, 2},
 	},
 	[413479] = {
 			{"by_school", "dmg_mod", 0.099999994, {1,2,3,4,5,6,7,}, 1, 0},
@@ -7542,6 +7547,6 @@ sc.shapeshift_passives = {
 	},
 	[413476] = {
 			{"raw", "res_phys_mod", -0.29999998, nil, 32, 0},
-			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", -0.29999998, {1,2,3,4,5,6,7,}, 1, 1},
 	},
 };

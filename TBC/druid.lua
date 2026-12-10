@@ -11,6 +11,10 @@ sc.lookups = {
 	tree_of_life_friendly_aura = 34123,
 };
 sc.dummies = {
+	[16959] = {{50, 50, 0},},
+};
+sc.dummy_values = {
+	primal_fury_rage = 50,
 };
 sc.spells = {
 	[5179] = {
@@ -2824,7 +2828,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -390,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3326,7 +3330,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -600,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -5269,7 +5273,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -800,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -5615,7 +5619,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -240,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -6479,7 +6483,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -1170,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -6795,6 +6799,9 @@ sc.talent_effects = {
 	[17120] = {
 			{"ability", "threat", -0.12, {33763,339,740,5185,8921,467,5176,29166,770,5570,774,16914,2912,18562,8936,}, 0, 0},
 	},
+	[33601] = {
+			{"aura_pts_flat", 1, 0.02, {17390,17392,9907,770,16857,17391,26993,778,9749,27011,}, 0, 0},
+	},
 	[24945] = {
 			{"ability", "effect_mod", 0.08, {33763,740,5185,8936,}, 0, 0},
 			{"ability", "effect_mod_ot", 0.08, {33763,740,774,8936,}, 0, 1},
@@ -6844,6 +6851,9 @@ sc.talent_effects = {
 	},
 	[34151] = {
 			{"by_attr", "stat_mod", 0.049999997, {5,}, 32, 0},
+	},
+	[33602] = {
+			{"aura_pts_flat", 1, 0.03, {17390,17392,9907,770,16857,17391,26993,778,9749,27011,}, 0, 0},
 	},
 	[17111] = {
 			{"ability", "effect_mod_ot", 0.049999997, {774,}, 0, 0},
@@ -7049,6 +7059,9 @@ sc.talent_effects = {
 	},
 	[17074] = {
 			{"ability", "crit", 0.099999994, {8936,}, 0, 0},
+	},
+	[33600] = {
+			{"aura_pts_flat", 1, 0.01, {17390,17392,9907,770,16857,17391,26993,778,9749,27011,}, 0, 0},
 	},
 	[16909] = {
 			{"ability", "crit_mod", 0.19999999, {8921,5176,2912,}, 0, 0},
@@ -7581,6 +7594,7 @@ sc.class_buffs = {
 local class_hostile_buffs = {
 	[16857] = {
 			{"by_school", "target_res_flat", -175, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[33878] = {
 			{"raw", "vuln_bleed", 0.29999998, nil, 1, 1},
@@ -7595,6 +7609,7 @@ local class_hostile_buffs = {
 	},
 	[17392] = {
 			{"by_school", "target_res_flat", -505, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[45281] = {
 			{"by_school", "vuln_mod", -0.02, {1,2,3,4,5,6,7,}, 1, 0},
@@ -7602,9 +7617,11 @@ local class_hostile_buffs = {
 	},
 	[770] = {
 			{"by_school", "target_res_flat", -175, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[17391] = {
 			{"by_school", "target_res_flat", -395, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[45282] = {
 			{"by_school", "vuln_mod", -0.03, {1,2,3,4,5,6,7,}, 1, 0},
@@ -7616,6 +7633,7 @@ local class_hostile_buffs = {
 	},
 	[17390] = {
 			{"by_school", "target_res_flat", -285, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[33983] = {
 			{"raw", "vuln_bleed", 0.29999998, nil, 1, 1},
@@ -7631,12 +7649,15 @@ local class_hostile_buffs = {
 	},
 	[26993] = {
 			{"by_school", "target_res_flat", -610, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[778] = {
 			{"by_school", "target_res_flat", -285, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[27011] = {
 			{"by_school", "target_res_flat", -610, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[22812] = {
 			{"by_school", "vuln_mod", -0.19999999, {1,2,3,4,5,6,7,}, 1, 1},
@@ -7653,6 +7674,7 @@ local class_hostile_buffs = {
 	},
 	[9749] = {
 			{"by_school", "target_res_flat", -395, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 	[33876] = {
 			{"raw", "vuln_bleed", 0.29999998, nil, 1, 1},
@@ -7660,6 +7682,7 @@ local class_hostile_buffs = {
 	},
 	[9907] = {
 			{"by_school", "target_res_flat", -505, {1,}, 0, 0},
+			{"raw", "phys_hit", 0, nil, 0, 1},
 	},
 };
 for k, v in pairs(class_hostile_buffs) do sc.hostile_buffs[k] = v; end
@@ -9978,7 +10001,7 @@ sc.shapeshift_passives = {
 			{"ability", "cost_mod", -0.19999999, {33763,740,29166,774,18562,8936,}, 0, 2},
 	},
 	[21178] = {
-			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", 0.29999998, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[9635] = {
 			{"raw", "base_res_phys_mod", 4, nil, 32, 0},
@@ -9987,6 +10010,6 @@ sc.shapeshift_passives = {
 	},
 	[3025] = {
 			{"raw", "ap_flat", 40, nil, 258, 0, nil, nil, 2, 20, 70},
-			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 1, 1},
 	},
 };

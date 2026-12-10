@@ -12,14 +12,29 @@ sc.lookups = {
 	taq_druid_feral_4p = 1213174,
 	taq_druid_restoration_4p = 1213160,
 	heart_of_the_wild = 17003,
+	rend_and_tear = 1223246,
+	blood_frenzy = 16958,
 	bloom = 1328621,
 };
 sc.dummies = {
 	[414677] = {{50, 50, 0},},
 	[1213174] = {{30, 30, 0},},
 	[1213160] = {{50, 50, 0},},
+	[16959] = {{50, 50, 0},},
 	[17003] = {{10, 10, 0, 85361},{20, 20, 1, 85360},{10, 10, 2, 127962},},
+	[1223246] = {{20, 20, 0, 85357},},
+	[16958] = {{100, 100, 0, 85352},{0, 0, 1, 85351},},
 	[1328621] = {{100, 100, 0},{50, 50, 1},},
+};
+sc.dummy_values = {
+	primal_fury_rage = 50,
+	taq_druid_restoration_4p_pct = 50,
+	taq_druid_feral_4p_pct = 30,
+	bloom_pct = 100,
+	rend_and_tear_pct = {3,6,9,12,15,},
+	blood_frenzy_chance = {50,100,},
+	heart_of_the_wild_bear_stamina_pct = {4,8,12,16,20,},
+	heart_of_the_wild_cat_strength_pct = {2,4,6,8,10,},
 };
 sc.spells = {
 	[408247] = {
@@ -47,7 +62,7 @@ sc.spells = {
 		base_id = 408247,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.base_mana_cost, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.base_mana_cost, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[5179] = {
 		direct = {
@@ -124,7 +139,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9888] = {
 		direct = {
@@ -273,7 +288,7 @@ sc.spells = {
 		gcd = 1.5000001,
 		train = 0,
 		anyschool = schools.nature,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.base_mana_cost, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.unobtainable),
 	},
 	[1082] = {
 		direct = {
@@ -646,7 +661,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[20742] = {
 		cast_time = 2,
@@ -674,7 +689,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.no_attack, comp_flags.bleed),
+			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
 		cast_time = 0,
 		cost = 50,
@@ -714,7 +729,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[408124] = {
 		direct = {
@@ -757,7 +772,7 @@ sc.spells = {
 		base_id = 408124,
 		gcd = 1,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9823] = {
 		periodic = {
@@ -771,7 +786,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.no_attack, comp_flags.bleed),
+			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
 		cast_time = 0,
 		cost = 50,
@@ -823,7 +838,7 @@ sc.spells = {
 		gcd = 0,
 		train = 0,
 		anyschool = schools.physical,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.unobtainable),
 	},
 	[1850] = {
 		cast_time = 0,
@@ -903,7 +918,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[8939] = {
 		direct = {
@@ -1039,7 +1054,7 @@ sc.spells = {
 		base_id = 414689,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.instant, spell_flags.binary, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.binary, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[774] = {
 		periodic = {
@@ -1311,7 +1326,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[436942] = {
 		direct = {
@@ -1350,7 +1365,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[1328617] = {
 		direct = {
@@ -1819,7 +1834,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.no_attack, comp_flags.bleed),
+			flags = bit.bor(0, comp_flags.ignores_mitigation, comp_flags.periodic, comp_flags.bleed),
 		},
 		cast_time = 0,
 		cost = 50,
@@ -1845,7 +1860,7 @@ sc.spells = {
 		gcd = 0,
 		train = 0,
 		anyschool = schools.physical,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.unobtainable),
 	},
 	[417059] = {
 		periodic = {
@@ -1872,7 +1887,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9834] = {
 		direct = {
@@ -1989,7 +2004,7 @@ sc.spells = {
 		gcd = 1.5000001,
 		train = 0,
 		anyschool = schools.physical,
-		flags = bit.bor(0, spell_flags.base_mana_cost, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.unobtainable),
 	},
 	[414644] = {
 		direct = {
@@ -2067,7 +2082,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9881] = {
 		direct = {
@@ -2432,7 +2447,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9910] = {
 		direct = {
@@ -2558,7 +2573,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[18657] = {
 		cast_time = 1.5000001,
@@ -2663,7 +2678,7 @@ sc.spells = {
 		base_id = 417157,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[5209] = {
 		cast_time = 0,
@@ -2918,7 +2933,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -780,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3254,7 +3269,7 @@ sc.spells = {
 		gcd = 1,
 		train = 0,
 		anyschool = schools.physical,
-		flags = bit.bor(0, spell_flags.instant, spell_flags.finishing_move_dur, spell_flags.refund_on_miss),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.finishing_move_dur, spell_flags.refund_on_miss, spell_flags.unobtainable),
 	},
 	[8918] = {
 		periodic = {
@@ -3309,7 +3324,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[22842] = {
 		periodic = {
@@ -3387,7 +3402,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[8903] = {
 		direct = {
@@ -3476,7 +3491,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -1200,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -3773,7 +3788,7 @@ sc.spells = {
 		gcd = 1,
 		train = 0,
 		anyschool = schools.physical,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.unobtainable),
 	},
 	[8907] = {
 		cast_time = 0,
@@ -3914,7 +3929,7 @@ sc.spells = {
 		base_id = 417448,
 		gcd = 1,
 		train = 0,
-		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[5217] = {
 		periodic = {
@@ -3941,7 +3956,7 @@ sc.spells = {
 		gcd = 0,
 		train = 0,
 		alias = 6603,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.eval, spell_flags.alias),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.eval, spell_flags.alias, spell_flags.unobtainable),
 	},
 	[9829] = {
 		direct = {
@@ -4082,7 +4097,7 @@ sc.spells = {
 		base_id = 414684,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[8927] = {
 		direct = {
@@ -4397,7 +4412,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[740] = {
 		periodic = {
@@ -4707,7 +4722,7 @@ sc.spells = {
 		base_id = 439748,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.base_mana_cost, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[1237950] = {
 		cast_time = 10,
@@ -5093,7 +5108,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[414924] = {
 		cast_time = 0,
@@ -5107,7 +5122,7 @@ sc.spells = {
 		gcd = 1.5000001,
 		train = 0,
 		anyschool = schools.physical,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.unobtainable),
 	},
 	[8950] = {
 		direct = {
@@ -5369,7 +5384,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[417057] = {
 		periodic = {
@@ -5396,7 +5411,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[5180] = {
 		direct = {
@@ -5597,7 +5612,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9841] = {
 		periodic = {
@@ -5675,7 +5690,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -480,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -5759,7 +5774,7 @@ sc.spells = {
 		gcd = 0,
 		train = 0,
 		anyschool = schools.physical,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.unobtainable),
 	},
 	[414687] = {
 		direct = {
@@ -5800,7 +5815,7 @@ sc.spells = {
 		base_id = 414687,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[783] = {
 		cast_time = 0,
@@ -6024,7 +6039,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9634] = {
 		cast_time = 0,
@@ -6172,7 +6187,7 @@ sc.spells = {
 		base_id = 428708,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[1075] = {
 		direct = {
@@ -6336,7 +6351,7 @@ sc.spells = {
 		base_id = 417057,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[25297] = {
 		direct = {
@@ -6414,7 +6429,7 @@ sc.spells = {
 		base_id = 436937,
 		gcd = 1.5000001,
 		train = 0,
-		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.heal, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[9490] = {
 		direct = {
@@ -6459,7 +6474,7 @@ sc.spells = {
 		base_id = 411128,
 		gcd = 1,
 		train = 0,
-		flags = bit.bor(0, spell_flags.instant, spell_flags.eval),
+		flags = bit.bor(0, spell_flags.instant, spell_flags.eval, spell_flags.unobtainable),
 	},
 	[770] = {
 		direct = {
@@ -6874,7 +6889,7 @@ sc.talent_effects = {
 			{"ability", "extra_dur_flat", 0.5, {9005,}, 0, 0, 0.001, 85341},
 	},
 	[17118] = {
-			{"by_school", "threat", -0.29999998, {4,7,}, 0, 0, 0.01, 85389},
+			{"by_school", "threat", -0.29999998, {4,7,}, 1, 0, 0.01, 85389},
 	},
 	[16942] = {
 			{"raw", "phys_crit", 0.02, nil, 32, 0, 0.01, 85348},
@@ -7127,7 +7142,7 @@ sc.class_buffs = {
 			{"by_school", "res_flat", 285, {1,}, 2, 0},
 	},
 	[467467] = {
-			{"aura_pts", 0, 1, {439745,}, 0, 1},
+			{"aura_pts", 0, 1, {24907,24932,439745,}, 0, 1},
 	},
 	[1278968] = {
 			{"raw", "melee_haste", -0.19999999, nil, 33, 1},
@@ -7194,6 +7209,10 @@ sc.class_buffs = {
 			{"ability", "cast_mod", -0.39999998, {5185,}, 0, 0},
 			{"ability", "cost_mod", -0.049999997, {740,5185,436937,774,417057,8936,}, 1, 1},
 	},
+	[24907] = {
+			{"raw", "phys_crit", 0.03, nil, 32, 0},
+			{"by_school", "crit", 0.03, {1,2,3,4,5,6,7,}, 32, 0},
+	},
 	[408261] = {
 			{"raw", "regen_while_casting", 0.5, nil, 0, 0},
 	},
@@ -7220,6 +7239,9 @@ sc.class_buffs = {
 	},
 	[1278965] = {
 			{"raw", "melee_haste", -0.19999999, nil, 33, 1},
+	},
+	[408255] = {
+			{"ability", "cast_mod_flat", -0.5, {2912,}, 64, 0},
 	},
 	[414800] = {
 			{"ability", "cast_mod", -1, {408247,5185,}, 64, 0},
@@ -7297,6 +7319,10 @@ sc.class_buffs = {
 	},
 	[768] = {
 			{"applies_aura", "shapeshift_passives", 0, {3025,}, 16, 0},
+	},
+	[24932] = {
+			{"raw", "phys_crit", 0.03, nil, 32, 0},
+			{"by_school", "crit", 0.03, {1,2,3,4,5,6,7,}, 32, 0},
 	},
 	[1126] = {
 			{"by_school", "res_flat", 34, {1,}, 2, 0},
@@ -7393,6 +7419,9 @@ local class_hostile_buffs = {
 	[437132] = {
 			{"by_school", "vuln_mod", 0.19999999, {4,}, 1, 0},
 			{"by_school", "vuln_mod", 0.19999999, {7,}, 1, 1},
+	},
+	[455868] = {
+			{"raw", "phys_hit", 0.01, nil, 0, 0},
 	},
 	[778] = {
 			{"by_school", "target_res_flat", -285, {1,}, 0, 0},
@@ -7527,6 +7556,7 @@ local class_aura_info = {
 	[28827] = {dur = 8},
 	[364163] = {dur = 3600},
 	[408024] = {dur = 20},
+	[408255] = {dur = 15, stacks = 4, charges = 1},
 	[408261] = {dur = 8},
 	[414800] = {dur = 15, charges = 1},
 	[417141] = {dur = 15},
@@ -7535,6 +7565,7 @@ local class_aura_info = {
 	[437132] = {dur = 12},
 	[442211] = {dur = 30},
 	[447548] = {dur = 10},
+	[455868] = {dur = 40},
 	[456195] = {dur = 20},
 	[460673] = {dur = 15},
 	[467088] = {dur = 15, stacks = 3, charges = 1},
@@ -7547,7 +7578,7 @@ local class_aura_info = {
 	[1226105] = {dur = 15, stacks = 5, charges = 1},
 	[1226106] = {dur = 15, stacks = 5, charges = 1},
 	[1226127] = {dur = 10},
-	[1262307] = {dur = 120},
+	[1262307] = {dur = 120, persists = true},
 	[1278759] = {dur = 10},
 	[1278965] = {dur = 10},
 	[1278968] = {dur = 10},
@@ -10729,7 +10760,7 @@ local set_bonuses = {
 	[1972] = {{3,1258496},{6,1258494},},
 	[1655] = {{3,9117},{6,9408},},
 	[390] = {{2,14467},{3,23044},{6,14047},},
-	[2102] = {{2,1300968},{4,1301095},},
+	[2102] = {{2,1300968},{4,1301095},{4,1335843},},
 	[507] = {{3,26169},{5,26171},},
 	[1706] = {{2,456488},{4,457323},{6,456492},},
 	[1789] = {{2,14590},},
@@ -10745,7 +10776,7 @@ local set_bonuses = {
 	[123] = {{2,9140},{4,18676},{5,1299738},},
 	[544] = {{2,14047},{6,14467},},
 	[1761] = {{2,14049},{6,14467},},
-	[1890] = {{6,1219359},},
+	[1890] = {{2,1219356},{6,1219359},},
 	[486] = {{2,7503},{3,7597},},
 	[1774] = {{2,14047},{4,23047},{6,14467},},
 	[321] = {{2,13385},{3,1251990},{5,1251984},{6,1251991},},
@@ -10767,8 +10798,8 @@ local set_bonuses = {
 	[2133] = {{2,14668},{3,9106},},
 	[1859] = {{3,1213310},},
 	[2093] = {{2,14467},{3,22804},{6,467550},},
-	[2100] = {{2,1300966},{3,1301068},{5,1301715},},
-	[2099] = {{2,1300956},{4,1301088},{5,1301708},},
+	[2100] = {{2,1300966},{3,1301068},{4,1335846},{5,1301715},},
+	[2099] = {{2,1300956},{4,1301088},{4,1335843},{5,1301708},},
 	[1678] = {{2,29095},{4,450517},{8,18679},},
 	[1742] = {{2,14467},{3,23044},{6,467550},},
 	[2097] = {{2,14467},{3,22804},{6,14047},},
@@ -10873,7 +10904,7 @@ local set_bonuses = {
 	[521] = {{4,28743},{8,28719},},
 	[526] = {{4,28764},},
 	[1590] = {{2,14027},},
-	[2105] = {{2,1300955},{3,1301045},},
+	[2105] = {{2,1300955},{3,1301045},{4,1335846},},
 	[1814] = {{4,467737},{6,467739},},
 	[362] = {{2,14384},{6,14467},},
 	[1786] = {{2,7516},{3,9764},{4,18686},{5,13665},},
@@ -10892,7 +10923,7 @@ local set_bonuses = {
 	[341] = {{2,14047},{6,14462},},
 	[202] = {{3,21973},{5,21092},{8,23550},},
 	[1941] = {{2,1226452},{4,1226454},{6,1226459},},
-	[2110] = {{2,1300957},{4,1301090},},
+	[2110] = {{2,1300957},{4,1301090},{4,1335843},},
 	[2109] = {{2,1300960},{4,1301093},},
 	[1861] = {{3,1213467},},
 	[1888] = {{2,1219373},{6,1219376},},
@@ -10927,7 +10958,7 @@ local set_bonuses = {
 	[1702] = {{2,456337},{4,457324},{6,456379},},
 	[402] = {{2,14467},{6,467550},},
 	[549] = {{2,14047},{4,23044},{6,14467},},
-	[2101] = {{2,1300945},{4,1301078},},
+	[2101] = {{2,1300945},{4,1301078},{4,1335843},},
 	[392] = {{2,14467},{3,23047},{6,14047},},
 	[2107] = {{2,1300948},{4,1301080},},
 	[2141] = {{8,23582},},
@@ -10947,7 +10978,7 @@ local set_bonuses = {
 	[1884] = {{2,1219474},{6,1219479},},
 	[2144] = {{3,23560},{8,23566},},
 	[1633] = {{3,14462},{6,9346},},
-	[2106] = {{2,1300951},{4,1301084},},
+	[2106] = {{2,1300951},{4,1301084},{4,1335843},},
 	[1625] = {{3,14462},{6,9336},},
 	[1768] = {{2,14047},{4,23044},{6,14467},},
 	[1908] = {{3,1223336},},
@@ -10991,7 +11022,7 @@ local set_bonuses = {
 	[1757] = {{2,14047},{4,22804},{6,14467},},
 	[1576] = {{3,429864},{5,429863},{8,429865},},
 	[1822] = {{6,468069},},
-	[124] = {{2,7516},{4,18676},},
+	[124] = {{2,7516},{4,18676},{5,1213289},},
 	[1899] = {{4,1218514},},
 	[1725] = {{2,14467},{6,14384},},
 	[487] = {{2,7503},{3,7597},},
@@ -11014,15 +11045,15 @@ local set_bonuses = {
 	[505] = {{3,26130},{5,23929},},
 	[382] = {{2,14049},{6,14467},},
 	[1681] = {{2,18679},{3,18378},{6,14047},},
-	[2114] = {{2,1300940},{5,1301242},},
+	[2114] = {{2,1300940},{4,1335846},{5,1301242},},
 	[513] = {{2,18679},{6,9344},{6,9334},{8,14803},},
-	[1882] = {{4,1219543},{6,1219544},},
+	[1882] = {{2,1219540},{4,1219543},{6,1219544},},
 	[500] = {{3,26118},},
 	[1666] = {{2,29097},{4,450512},{6,450608},{8,18679},},
 	[1627] = {{3,14462},{6,9336},},
 	[1704] = {{2,456396},{4,456398},{6,456402},},
 	[1754] = {{2,14047},{4,23044},{6,14467},},
-	[2111] = {{2,1300959},},
+	[2111] = {{2,1300959},{4,1335846},},
 	[261] = {{2,1298478},{3,1314828},},
 	[1951] = {{2,1226984},{4,1226986},{6,1226997},},
 	[1788] = {{2,7516},{3,9140},{4,18686},{5,13665},},
@@ -11043,18 +11074,19 @@ local set_bonuses = {
 	[1715] = {{4,457530},{6,457532},},
 	[215] = {{3,23559},},
 	[1737] = {{2,14467},{6,14049},},
-	[2098] = {{2,1300947},{5,1301488},},
+	[2098] = {{2,1300947},{4,1335846},{5,1301488},},
 	[1949] = {{2,1227153},{4,1227159},{6,1227164},},
 	[2086] = {{2,14047},{6,14467},},
 	[1799] = {{2,13387},},
 	[1665] = {{3,14462},{6,9336},},
 	[1714] = {{4,457520},{6,457524},},
 	[525] = {{2,28807},{4,28809},{6,28808},},
+	[1858] = {{3,1213201},},
 	[1635] = {{3,14462},{6,9318},},
 	[1632] = {{3,14462},{6,9346},},
 	[188] = {{2,18679},{3,9346},{6,18378},},
 	[1677] = {{2,29096},{4,30771},{8,18679},},
-	[1901] = {{6,1218509},},
+	[1901] = {{2,1218482},{6,1218509},},
 	[1943] = {{2,1226423},{4,1226446},{6,1226432},},
 	[1838] = {{2,1213171},{4,1213174},},
 	[1793] = {{2,14590},{2,460230},},
@@ -11107,7 +11139,7 @@ local set_bonuses = {
 	[161] = {{2,14707},{3,1292025},{5,7534},},
 	[1749] = {{2,17371},{6,14467},},
 	[1780] = {{2,18036},{2,461697},},
-	[1894] = {{6,1219226},},
+	[1894] = {{2,1219205},{6,1219226},},
 	[474] = {{2,13675},{5,24431},},
 	[543] = {{2,14384},{6,14467},},
 	[182] = {{2,18679},{3,9346},{6,18378},},
@@ -11169,7 +11201,7 @@ local set_bonuses = {
 	[1844] = {{2,1213410},{4,1213413},},
 	[1936] = {{2,1226340},{6,1226365},},
 	[221] = {{6,7597},},
-	[2115] = {{2,1300934},{3,1300999},{4,1301075},},
+	[2115] = {{2,1300934},{3,1300999},{4,1301075},{4,1335843},},
 	[1764] = {{2,14049},{6,14467},},
 	[530] = {{2,28755},{8,28751},},
 	[523] = {{2,28844},{4,28843},{6,28842},},
@@ -11200,7 +11232,7 @@ local set_bonuses = {
 	[498] = {{3,26114},},
 	[1956] = {{2,1231556},},
 	[1658] = {{3,9117},{6,9408},},
-	[1886] = {{4,1219413},},
+	[1886] = {{2,1219382},{4,1219413},},
 	[1819] = {{4,467909},{6,467916},},
 	[534] = {{3,29068},},
 	[1816] = {{2,467804},{4,467809},{6,467814},},
@@ -11365,6 +11397,9 @@ local set_effects = {
 	[24480] = {
 			{"ability", "crit", 0.03, {2912,}, 0, 0},
 	},
+	[1218482] = {
+			{"raw", "expertise", 0.02, nil, 2, 0},
+	},
 	[21871] = {
 			{"ability", "extra_dur_flat", 3.0000002, {774,417057,}, 0, 0},
 	},
@@ -11418,7 +11453,10 @@ local set_effects = {
 			{"ability", "ignore_cant_crit", 1, {1822,1328618,1082,1079,}, 0, 0},
 	},
 	[1301242] = {
-			{"ability", "extra_dur_flat", 3.0000002, {5570,}, 0, 0},
+			{"ability", "extra_dur_flat", 4, {5570,}, 0, 0},
+	},
+	[1213201] = {
+			{"raw", "expertise", 0.049999997, nil, 2, 0},
 	},
 	[457323] = {
 			{"raw", "phys_crit", 0.02, nil, 32, 0},
@@ -11519,6 +11557,9 @@ local enchant_effects = {
 	[455872] = {
 			{"ability", "ignore_cant_crit", 1, {1822,1328618,1082,1079,}, 0, 0},
 	},
+	[1213201] = {
+			{"raw", "expertise", 0.049999997, nil, 2, 0},
+	},
 	[457323] = {
 			{"raw", "phys_crit", 0.02, nil, 32, 0},
 			{"by_school", "crit", 0.02, {1,2,3,4,5,6,7,}, 32, 1},
@@ -11577,6 +11618,7 @@ local enchants = {
 	[7854] = {467205,},
 	[7851] = {456322,},
 	[7866] = {455858,},
+	[7875] = {1213201,},
 	[7850] = {456222,},
 	[7105] = {417149,},
 	[6975] = {414677,},
@@ -11692,7 +11734,7 @@ sc.shapeshift_passives = {
 			{"by_school", "dmg_mod", 0.099999994, {4,7,}, 1, 3},
 	},
 	[21178] = {
-			{"by_school", "threat", 1.15, {1,2,3,4,5,6,7,}, 0, 0},
+			{"by_school", "threat", 1.15, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[9635] = {
 			{"raw", "base_res_phys_mod", 3.6, nil, 32, 1},
@@ -11708,9 +11750,10 @@ sc.shapeshift_passives = {
 	},
 	[3025] = {
 			{"raw", "ap_flat", 12, nil, 258, 0, nil, nil, 2, 6, 60},
-			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 0, 1},
+			{"by_school", "threat", -0.29, {1,2,3,4,5,6,7,}, 1, 1},
 			{"ability", "cost_mod", -1, {770,}, 0, 2},
 			{"ability", "gcd_flat", -0.5, {770,}, 0, 4},
 			{"by_attr", "ap_of_stat_pct", 1, {2,}, 32, 5},
 	},
 };
+sc.bleeds = {772,703,27555,1824,1943,1823,1822,9492,9752,6546,6548,6547,1079,9493,8631,8632,8639,8640,8633,9904,11273,11275,11274,9894,9896,11573,11574,11289,11290,11572,14874,14903,15583,24120,24119,24332,24331,24118,27638,27556,412096,414644,417441,417448,424785,458436,458481,458482,462724,462726,462727,462728,462729,462730,412613,412609,1235826,1235827,1265038,1265039,1265040,1265041,1265042,1265065,1265066,1265067,1265068,1265069,1265883,1271514,1299332,1310536,1328616,1328617,9826,9824,9007,};

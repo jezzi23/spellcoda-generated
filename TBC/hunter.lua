@@ -10,6 +10,15 @@ sc.equippable_armors_mask = 15;
 sc.lookups = {
 };
 sc.dummies = {
+	[35029] = {{1, 1, 0},{10, 10, 1},},
+	[35030] = {{2, 2, 0},{20, 20, 1},},
+	[34497] = {{33, 33, 0},},
+	[34498] = {{66, 66, 0},},
+	[34499] = {{100, 100, 0},},
+};
+sc.dummy_values = {
+	thrill_of_the_hunt_chance = {33,66,100,},
+	focused_fire_pct = {1,2,},
 };
 sc.pet_families = {1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 20, 21, 24, 25, 26, 27, 30, 31, 32, 33, 34, 35, };
 sc.spells = {
@@ -79,7 +88,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -405,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 150,
@@ -196,7 +205,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -828,7 +837,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -990,7 +999,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -140,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 50,
@@ -1373,7 +1382,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 25,
@@ -1666,7 +1675,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -2152,7 +2161,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -545,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 205,
@@ -3149,7 +3158,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 35,
@@ -3187,7 +3196,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -4316,7 +4325,7 @@ sc.spells = {
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
-			flags = bit.bor(0, comp_flags.unbounded_aoe, comp_flags.no_attack),
+			flags = bit.bor(0, comp_flags.unbounded_aoe),
 		},
 		cast_time = 0,
 		cost = 20,
@@ -5599,7 +5608,7 @@ sc.spells = {
 		direct = {
 			threat_mod_flat = -280,
 			school1 = schools.physical,
-			flags = bit.bor(0, comp_flags.no_attack),
+			flags = bit.bor(0),
 		},
 		cast_time = 0,
 		cost = 100,
@@ -6941,6 +6950,9 @@ sc.class_buffs = {
 	[35098] = {
 			{"ability", "effect_mod", 0.099999994, {19434,3044,75,}, 64, 0},
 	},
+	[35346] = {
+			{"raw", "attacker_melee_hit", -0.5, nil, 64, 2},
+	},
 };
 local class_hostile_buffs = {
 	[31615] = {
@@ -7026,6 +7038,7 @@ local class_aura_info = {
 	[34837] = {dur = 8},
 	[35098] = {dur = 20, charges = 1},
 	[35099] = {dur = 20, charges = 1},
+	[35346] = {dur = 4, charges = 1},
 	[35383] = {dur = 20, stacks = 99},
 	[36828] = {dur = 10},
 	[37508] = {dur = 6},
