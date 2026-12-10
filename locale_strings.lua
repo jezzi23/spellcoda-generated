@@ -734,7 +734,6 @@ for _, v in ipairs({
   "Toggle old rank warning overlay",
   "Tooltip",
   "Tooltip display",
-  "Tooltip spell display options:",
   "Top",
   "Top label",
   "Total",
