@@ -592,8 +592,8 @@ sc.spells = {
 	},
 	[699] = {
 		periodic = {
-			min = 14,
-			max = 14,
+			min = 17,
+			max = 17,
 			var = 0,
 			tick_time = 1,
 			dur = 5,
@@ -1797,8 +1797,8 @@ sc.spells = {
 	},
 	[7651] = {
 		periodic = {
-			min = 28,
-			max = 28,
+			min = 34,
+			max = 34,
 			var = 0,
 			tick_time = 1,
 			dur = 5,
@@ -2044,8 +2044,8 @@ sc.spells = {
 	},
 	[709] = {
 		periodic = {
-			min = 22,
-			max = 22,
+			min = 26,
+			max = 26,
 			var = 0,
 			tick_time = 1,
 			dur = 5,
@@ -3149,8 +3149,8 @@ sc.spells = {
 	},
 	[11699] = {
 		periodic = {
-			min = 39,
-			max = 39,
+			min = 43,
+			max = 43,
 			var = 0,
 			tick_time = 1,
 			dur = 5,
@@ -5549,8 +5549,8 @@ sc.spells = {
 	},
 	[689] = {
 		periodic = {
-			min = 10,
-			max = 10,
+			min = 12,
+			max = 12,
 			var = 0,
 			tick_time = 1,
 			dur = 5,

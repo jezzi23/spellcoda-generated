@@ -848,7 +848,7 @@ elseif sc.locale == "enUS" then
 		[1471] = "+45 Shadow Resistance",
 		[1472] = "+46 Shadow Resistance",
 		[1483] = "Mana +150",
-		[1503] = "HP +100",
+		[1503] = "HP +150",
 		[1504] = "Armor +125",
 		[1505] = "+20 Fire Resistance",
 		[1506] = "Strength +8",
