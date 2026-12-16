@@ -930,8 +930,8 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.channel, spell_flags.cd, spell_flags.eval, spell_flags.talent),
 		healing_version = {
 		direct = {
-			min = 268,
-			max = 268,
+			min = 536,
+			max = 536,
 			var = 0,
 			school1 = schools.holy,
 			coef = 0.19,
@@ -942,8 +942,8 @@ sc.spells = {
 			flags = bit.bor(0),
 		},
 		periodic = {
-			min = 268,
-			max = 268,
+			min = 536,
+			max = 536,
 			var = 0,
 			tick_time = 1,
 			dur = 2,
@@ -1273,8 +1273,8 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.channel, spell_flags.cd, spell_flags.eval, spell_flags.talent),
 		healing_version = {
 		direct = {
-			min = 126,
-			max = 126,
+			min = 252,
+			max = 252,
 			var = 0,
 			school1 = schools.holy,
 			coef = 0.19,
@@ -1285,8 +1285,8 @@ sc.spells = {
 			flags = bit.bor(0),
 		},
 		periodic = {
-			min = 126,
-			max = 126,
+			min = 252,
+			max = 252,
 			var = 0,
 			tick_time = 1,
 			dur = 2,
@@ -2656,8 +2656,8 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.channel, spell_flags.cd, spell_flags.eval, spell_flags.talent),
 		healing_version = {
 		direct = {
-			min = 425,
-			max = 425,
+			min = 850,
+			max = 850,
 			var = 0,
 			school1 = schools.holy,
 			coef = 0.19,
@@ -2668,8 +2668,8 @@ sc.spells = {
 			flags = bit.bor(0),
 		},
 		periodic = {
-			min = 425,
-			max = 425,
+			min = 850,
+			max = 850,
 			var = 0,
 			tick_time = 1,
 			dur = 2,
@@ -4292,8 +4292,8 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.channel, spell_flags.cd, spell_flags.eval, spell_flags.talent),
 		healing_version = {
 		direct = {
-			min = 200,
-			max = 200,
+			min = 400,
+			max = 400,
 			var = 0,
 			school1 = schools.holy,
 			coef = 0.19,
@@ -4304,8 +4304,8 @@ sc.spells = {
 			flags = bit.bor(0),
 		},
 		periodic = {
-			min = 200,
-			max = 200,
+			min = 400,
+			max = 400,
 			var = 0,
 			tick_time = 1,
 			dur = 2,
@@ -6889,7 +6889,7 @@ sc.talent_nodes = {
 };
 sc.talent_effects = {
 	[402000] = {
-			{"ability", "cost_mod", -0.14999999, {17,}, 1, 1},
+			{"ability", "cost_mod", -0.59999996, {17,}, 1, 1},
 	},
 	[14523] = {
 			{"by_school", "threat", -0.29999998, {2,6,}, 1, 0, 0.01, 83142},
@@ -7367,6 +7367,10 @@ sc.class_buffs = {
 	[402794] = {
 			{"raw", "cast_haste", -0.59999996, nil, 1, 0},
 	},
+	[10060] = {
+			{"raw", "heal_mod", 0.19999999, nil, 1, 2},
+			{"by_school", "dmg_mod", 0.19999999, {1,2,3,4,5,6,7,}, 1, 3},
+	},
 	[2651] = {
 			{"raw", "attacker_melee_hit", -0.5, nil, 64, 0},
 	},
@@ -7453,6 +7457,7 @@ local class_aura_info = {
 	[2943] = {dur = 120},
 	[7128] = {dur = 600, charges = 20},
 	[9035] = {dur = 120},
+	[10060] = {dur = 15},
 	[10911] = {dur = 60},
 	[10912] = {dur = 60},
 	[10951] = {dur = 600, charges = 20},
@@ -11296,7 +11301,7 @@ local set_effects = {
 for k, v in pairs(set_effects) do sc.set_effects[k] = v; end
 local enchant_effects = {
 	[402000] = {
-			{"ability", "cost_mod", -0.14999999, {17,}, 1, 1},
+			{"ability", "cost_mod", -0.59999996, {17,}, 1, 1},
 	},
 	[1213705] = {
 			{"ability", "cast_mod", -1, {431655,}, 0, 0},

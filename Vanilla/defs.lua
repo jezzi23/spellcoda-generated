@@ -1,9 +1,9 @@
 -- THIS FILE IS GENERATED
 local _, sc = ...;
-sc.addon_build_id = 3109;
+sc.addon_build_id = 3112;
 sc.client_name_src = "wow_classic_era";
 sc.client_version_src = "1.15.9.71313";
-sc.hotfixes_fetched_utc = "2026-12-15T11:50:43Z";
+sc.hotfixes_fetched_utc = "2026-12-16T11:30:17Z";
 _, sc.class = UnitClass("player");
 _, _, sc.race = UnitRace("player");
 sc.faction = UnitFactionGroup("player");

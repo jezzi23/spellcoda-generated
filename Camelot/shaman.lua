@@ -381,6 +381,18 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.base_mana_cost, spell_flags.instant),
 	},
 	[1239243] = {
+		direct = {
+			min = 161,
+			max = 161,
+			var = 0,
+			school1 = schools.nature,
+			coef = 0.2,
+			per_lvl = 3.7,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			threat_mod = -0.75,
+			flags = bit.bor(0, comp_flags.periodic),
+		},
 		periodic = {
 			min = 161,
 			max = 161,
@@ -388,7 +400,7 @@ sc.spells = {
 			tick_time = 3.0000002,
 			dur = 15.000001,
 			school1 = schools.nature,
-			coef = 0.1,
+			coef = 0.2,
 			per_lvl = 3.7,
 			per_lvl_sq = 0,
 			jump_amp = 1,
@@ -1570,8 +1582,8 @@ sc.spells = {
 	},
 	[17359] = {
 		periodic = {
-			min = 197,
-			max = 197,
+			min = 246,
+			max = 246,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 13.000001,
@@ -1724,6 +1736,18 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.heal, spell_flags.eval),
 	},
 	[1239242] = {
+		direct = {
+			min = 115,
+			max = 115,
+			var = 0,
+			school1 = schools.nature,
+			coef = 0.2,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			threat_mod = -0.75,
+			flags = bit.bor(0, comp_flags.periodic),
+		},
 		periodic = {
 			min = 115,
 			max = 115,
@@ -1731,7 +1755,7 @@ sc.spells = {
 			tick_time = 3.0000002,
 			dur = 15.000001,
 			school1 = schools.nature,
-			coef = 0.1,
+			coef = 0.2,
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
@@ -2118,8 +2142,8 @@ sc.spells = {
 	},
 	[17354] = {
 		periodic = {
-			min = 133,
-			max = 133,
+			min = 166,
+			max = 166,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 13.000001,
@@ -3612,8 +3636,8 @@ sc.spells = {
 	},
 	[16190] = {
 		periodic = {
-			min = 88,
-			max = 88,
+			min = 110,
+			max = 110,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 13.000001,
@@ -3653,6 +3677,18 @@ sc.spells = {
 		flags = bit.bor(0, spell_flags.base_mana_cost),
 	},
 	[408521] = {
+		direct = {
+			min = 89,
+			max = 89,
+			var = 0,
+			school1 = schools.nature,
+			coef = 0.2,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			threat_mod = -0.75,
+			flags = bit.bor(0, comp_flags.periodic),
+		},
 		periodic = {
 			min = 89,
 			max = 89,
@@ -3660,7 +3696,7 @@ sc.spells = {
 			tick_time = 3.0000002,
 			dur = 15.000001,
 			school1 = schools.nature,
-			coef = 0.1,
+			coef = 0.2,
 			per_lvl = 0,
 			per_lvl_sq = 0,
 			jump_amp = 1,
@@ -4252,8 +4288,8 @@ sc.spells = {
 	},
 	[1325256] = {
 		periodic = {
-			min = 290,
-			max = 290,
+			min = 363,
+			max = 363,
 			var = 0,
 			tick_time = 3.0000002,
 			dur = 13.000001,
@@ -4540,6 +4576,7 @@ sc.talent_effects = {
 	[16178] = {
 			{"ability", "effect_mod", 0.099999994, {1064,408521,8004,331,}, 0, 0, 0.01, 85323},
 			{"ability", "effect_mod_ot", 0.099999994, {408521,}, 0, 1, 0.01, 87379},
+			{"ability", "cast_mod_flat", -0.5, {1064,331,}, 0, 2, 0.001, 129555},
 	},
 	[16261] = {
 			{"ability", "effect_mod", 0.049999997, {324,}, 0, 0, 0.01, 85295},
@@ -4802,7 +4839,7 @@ sc.class_buffs = {
 			{"by_school", "threat", -0.19999999, {1,2,3,4,5,6,7,}, 1, 0},
 	},
 	[16191] = {
-			{"raw", "mp5_flat", 146.66666, nil, 0, 0},
+			{"raw", "mp5_flat", 183.33331, nil, 0, 0},
 	},
 	[25102] = {
 			{"aura_pts_flat", -1, 9, {10493,5677,10494,24853,10491,}, 0, 0},
@@ -4875,7 +4912,7 @@ sc.class_buffs = {
 			{"applies_aura", "shapeshift_passives", 0, {}, 16, 0},
 	},
 	[1325257] = {
-			{"raw", "mp5_flat", 483.33328, nil, 0, 0},
+			{"raw", "mp5_flat", 604.99994, nil, 0, 0},
 	},
 	[443320] = {
 			{"raw", "phys_mod", 0.049999997, nil, 1, 0},
@@ -5002,7 +5039,7 @@ sc.class_buffs = {
 			{"raw", "mp5_flat", 82.5, nil, 0, 0},
 	},
 	[17355] = {
-			{"raw", "mp5_flat", 221.66664, nil, 0, 0},
+			{"raw", "mp5_flat", 276.66663, nil, 0, 0},
 	},
 	[1233835] = {
 			{"ability", "effect_mod", 0.099999994, {408490,}, 64, 0},
@@ -5021,7 +5058,7 @@ sc.class_buffs = {
 			{"by_attr", "stat_flat", 14, {1,}, 2, 0},
 	},
 	[17360] = {
-			{"raw", "mp5_flat", 328.3333, nil, 0, 0},
+			{"raw", "mp5_flat", 409.99997, nil, 0, 0},
 	},
 };
 local class_hostile_buffs = {
