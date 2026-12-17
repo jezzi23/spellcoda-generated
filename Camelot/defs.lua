@@ -1,9 +1,9 @@
 -- THIS FILE IS GENERATED
 local _, sc = ...;
-sc.addon_build_id = 3112;
+sc.addon_build_id = 3115;
 sc.client_name_src = "wowf";
 sc.client_version_src = "1.60.1.71427";
-sc.hotfixes_fetched_utc = "2026-12-16T11:32:43Z";
+sc.hotfixes_fetched_utc = "2026-12-17T11:32:17Z";
 _, sc.class = UnitClass("player");
 _, _, sc.race = UnitRace("player");
 sc.faction = UnitFactionGroup("player");
