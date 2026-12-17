@@ -8,13 +8,10 @@ local comp_flags = sc.comp_flags
 sc.equippable_weapons_mask = 42032;
 sc.equippable_armors_mask = 7;
 sc.lookups = {
-	tree_of_life_friendly_aura = 34123,
-};
-sc.dummies = {
-	[16959] = {{50, 50, 0},},
 };
 sc.dummy_values = {
 	primal_fury_rage = 50,
+	tree_of_life_spirit_pct = 25,
 };
 sc.spells = {
 	[5179] = {

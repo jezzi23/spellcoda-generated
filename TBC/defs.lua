@@ -1,9 +1,10 @@
 -- THIS FILE IS GENERATED
 local _, sc = ...;
-sc.addon_build_id = 3115;
+sc.addon_build_id = 3116;
+sc.generated_for_addon = {major = 0, minor = 26};
 sc.client_name_src = "wow_anniversary";
 sc.client_version_src = "2.5.6.71321";
-sc.hotfixes_fetched_utc = "2026-12-17T11:31:18Z";
+sc.hotfixes_fetched_utc = "2026-12-17T22:34:52Z";
 _, sc.class = UnitClass("player");
 _, _, sc.race = UnitRace("player");
 sc.faction = UnitFactionGroup("player");

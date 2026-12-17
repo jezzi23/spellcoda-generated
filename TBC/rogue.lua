@@ -9,22 +9,13 @@ sc.equippable_weapons_mask = 368796;
 sc.equippable_armors_mask = 7;
 sc.lookups = {
 };
-sc.dummies = {
-	[14113] = {{2, 2, 0},},
-	[14114] = {{4, 4, 0},},
-	[14115] = {{6, 6, 0},},
-	[14116] = {{8, 8, 0},},
-	[14117] = {{10, 10, 0},},
-	[14181] = {{25, 25, 0},},
-	[31244] = {{40, 40, 0},{10, 10, 1},},
-	[31245] = {{80, 80, 0},{20, 20, 1},},
-	[35542] = {{3, 3, 0},},
-};
 sc.dummy_values = {
 	relentless_strikes_energy = 25,
 	improved_poisons_chance = {2,4,6,8,10,},
 	quick_recovery_pct = {40,80,},
 	combat_potency_energy = 3,
+	combat_potency_chance = 20,
+	relentless_strikes_chance = 20,
 };
 sc.spells = {
 	[8676] = {
@@ -3597,6 +3588,7 @@ sc.talent_effects = {
 			{"creature", "dmg_mod", 0.02, {211,}, 1, 0},
 	},
 	[32601] = {
+			{"ability", "ignore_dodge", 1, {32645,26679,1943,2098,}, 0, 0},
 			{"ability", "effect_mod", 0.099999994, {53,1752,1776,}, 0, 1},
 	},
 	[31385] = {

@@ -9,8 +9,6 @@ sc.equippable_weapons_mask = 0;
 sc.equippable_armors_mask = 0;
 sc.lookups = {
 };
-sc.dummies = {
-};
 sc.dummy_values = {
 };
 sc.spells = {

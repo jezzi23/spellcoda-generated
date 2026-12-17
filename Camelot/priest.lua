@@ -10,19 +10,7 @@ sc.equippable_armors_mask = 3;
 sc.lookups = {
 	divine_aegis = 431622,
 	t2_priest_healer_6p = 467586,
-	early_demise = 1310076,
-	improved_mind_flay = 1225139,
-	power_in_light = 1309969,
-	renewed_hope = 425280,
 	weakened_soul = 6788,
-};
-sc.dummies = {
-	[431622] = {{15, 15, 0, 83134},{20, 20, 1},},
-	[467586] = {{25, 25, 0},},
-	[1310076] = {{30, 30, 0, 109097},{20, 20, 1},},
-	[1225139] = {{20, 20, 0, 83151},},
-	[1309969] = {{15, 15, 0, 109048},},
-	[425280] = {{10, 10, 0, 83131},{-5000, -5000, 1, 83130},},
 };
 sc.dummy_values = {
 	divine_aegis_pct = {5,10,15,},
@@ -7466,7 +7454,7 @@ local class_aura_info = {
 	[10958] = {dur = 600},
 	[14751] = {charges = 1},
 	[15007] = {persists = true},
-	[15258] = {dur = 15, stacks = 5},
+	[15258] = {dur = 15, stacks = 5, stack_proc = 15257, stack_school = 32},
 	[16873] = {dur = 1800},
 	[16875] = {dur = 1800},
 	[18125] = {dur = 600},

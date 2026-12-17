@@ -9,9 +9,9 @@ sc.equippable_weapons_mask = 499;
 sc.equippable_armors_mask = 95;
 sc.lookups = {
 };
-sc.dummies = {
-};
 sc.dummy_values = {
+	illumination_chance = {20,40,60,80,100,},
+	illumination_mana_pct = 60,
 };
 sc.spells = {
 	[20347] = {

@@ -10,16 +10,9 @@ sc.equippable_armors_mask = 79;
 sc.lookups = {
 	healing_way = 29203,
 };
-sc.dummies = {
-	[30675] = {{4, 4, 0},},
-	[30678] = {{8, 8, 0},},
-	[30679] = {{12, 12, 0},},
-	[30680] = {{16, 16, 0},},
-	[30681] = {{20, 20, 0},},
-	[29203] = {{6, 6, 0},},
-};
 sc.dummy_values = {
 	lightning_overload_chance = {4,8,12,16,20,},
+	elemental_focus_chance = 100,
 	healing_way_pct = 6,
 };
 sc.spells = {
@@ -5074,7 +5067,7 @@ sc.talent_effects = {
 			{"raw", "base_res_phys_mod", 0.06, nil, 32, 0},
 	},
 	[30818] = {
-			{"raw", "phys_hit", 0.04, nil, 0, 0},
+			{"raw", "phys_hit_dw", 0.04, nil, 0, 0},
 	},
 	[29087] = {
 			{"wpn_subclass", "phys_mod", 0.08, {42035}, 9, 0},
@@ -5167,7 +5160,7 @@ sc.talent_effects = {
 			{"ability", "effect_mod_ot", 0.04, {8050,}, 0, 1},
 	},
 	[30819] = {
-			{"raw", "phys_hit", 0.06, nil, 0, 0},
+			{"raw", "phys_hit_dw", 0.06, nil, 0, 0},
 	},
 	[29187] = {
 			{"ability", "threat", -0.049999997, {1064,8004,331,}, 0, 0},
@@ -5385,7 +5378,7 @@ sc.talent_effects = {
 			{"wpn_subclass", "phys_mod", 0.02, {42035}, 9, 0},
 	},
 	[30816] = {
-			{"raw", "phys_hit", 0.02, nil, 0, 0},
+			{"raw", "phys_hit_dw", 0.02, nil, 0, 0},
 	},
 	[29086] = {
 			{"wpn_subclass", "phys_mod", 0.06, {42035}, 9, 0},

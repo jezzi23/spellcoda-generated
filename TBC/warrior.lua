@@ -9,16 +9,8 @@ sc.equippable_weapons_mask = 370175;
 sc.equippable_armors_mask = 95;
 sc.lookups = {
 };
-sc.dummies = {
-	[20504] = {{-1, -1, 0},{-25, -25, 1},},
-	[20505] = {{-2, -2, 0},{-50, -50, 1},},
-	[29623] = {{25, 25, 0},},
-	[12964] = {{10, 10, 0},},
-};
 sc.dummy_values = {
 	unbridled_wrath_rage = 10,
-	weapon_mastery_dodge = {-1,-2,},
-	endless_rage_pct = {25,},
 };
 sc.spells = {
 	[23925] = {
@@ -4051,6 +4043,9 @@ sc.talent_effects = {
 	[20502] = {
 			{"ability", "cost_mod_flat", -20, {5308,20647,}, 0, 0},
 	},
+	[29623] = {
+			{"raw", "rage_from_damage_mod", 0.25, nil, 0, 0},
+	},
 	[12811] = {
 			{"ability", "cost_mod_flat", -30, {20243,7386,}, 0, 0},
 	},
@@ -4076,6 +4071,9 @@ sc.talent_effects = {
 	},
 	[12697] = {
 			{"aura_pts_flat", -1, 0.59999996, {29320,20508,35412,}, 0, 0},
+	},
+	[20504] = {
+			{"raw", "target_dodge", -0.01, nil, 0, 0},
 	},
 	[12285] = {
 			{"aura_pts_flat", -1, 0.29999998, {29320,20508,35412,}, 0, 0},
@@ -4213,6 +4211,9 @@ sc.talent_effects = {
 	},
 	[12856] = {
 			{"wpn_subclass", "phys_crit", 0.049999997, {173555}, 40, 0},
+	},
+	[20505] = {
+			{"raw", "target_dodge", -0.02, nil, 0, 0},
 	},
 	[12861] = {
 			{"aura_pts", -1, 0.25, {27578,469,}, 0, 0},

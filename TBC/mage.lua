@@ -9,9 +9,8 @@ sc.equippable_weapons_mask = 558208;
 sc.equippable_armors_mask = 3;
 sc.lookups = {
 };
-sc.dummies = {
-};
 sc.dummy_values = {
+	arcane_concentration_chance = {2,4,6,8,10,},
 };
 sc.spells = {
 	[10201] = {

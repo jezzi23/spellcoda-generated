@@ -9,13 +9,6 @@ sc.equippable_weapons_mask = 370175;
 sc.equippable_armors_mask = 15;
 sc.lookups = {
 };
-sc.dummies = {
-	[35029] = {{1, 1, 0},{10, 10, 1},},
-	[35030] = {{2, 2, 0},{20, 20, 1},},
-	[34497] = {{33, 33, 0},},
-	[34498] = {{66, 66, 0},},
-	[34499] = {{100, 100, 0},},
-};
 sc.dummy_values = {
 	thrill_of_the_hunt_chance = {33,66,100,},
 	focused_fire_pct = {1,2,},

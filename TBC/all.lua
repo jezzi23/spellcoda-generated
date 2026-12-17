@@ -27021,12 +27021,12 @@ sc.enchant_effects = {
 	[27963] = {
 			{"by_school", "res_flat", 7, {2,3,4,5,6,7,}, 2, 0},
 	},
+	[37890] = {
+			{"by_school", "res_flat", 8, {3,4,5,6,7,}, 2, 0},
+	},
 	[-342772] = {
 			{"raw", "melee_hit_rating_flat", 4, nil, 2, 0},
 			{"raw", "ranged_hit_rating_flat", 4, nil, 2, 0},
-	},
-	[37890] = {
-			{"by_school", "res_flat", 8, {3,4,5,6,7,}, 2, 0},
 	},
 	[14415] = {
 			{"by_attr", "stat_flat", 25, {4,}, 2, 0},
@@ -48581,6 +48581,7 @@ sc.procs = {
 	[17483] = {spell = 17483, ppm = 1, assumed = true, triggers = 3, },
 	[13897] = {spell = 13897, ppm = 1, assumed = true, triggers = 3, },
 	[20883] = {spell = 20883, ppm = 1, assumed = true, triggers = 3, },
+	[37564] = {spell = 37563, chance = 1, triggers = 0, abilities = {[596] = true, }, },
 	[23686] = {spell = 23687, ppm = 1, assumed = true, triggers = 3, },
 	[26890] = {spell = 26890, poison = true, chance = 0.19999999, triggers = 3, },
 	[10373] = {spell = 10373, ppm = 1, assumed = true, triggers = 3, },
@@ -48607,6 +48608,7 @@ sc.procs = {
 	[16559] = {spell = 16559, ppm = 1, assumed = true, triggers = 3, },
 	[18082] = {spell = 18082, ppm = 1, assumed = true, triggers = 3, },
 	[12812] = {chance = 0.02, icd = 0.5, triggers = 3, extra_attacks = 1, wpn_mask = 384, },
+	[22010] = {spell = 22009, chance = 1, triggers = 0, abilities = {[2060] = true, }, },
 	[46579] = {spell = 46579, ppm = 1, assumed = true, triggers = 3, },
 	[18112] = {spell = 18112, ppm = 1, assumed = true, triggers = 3, },
 	[11335] = {spell = 11335, poison = true, chance = 0.19999999, triggers = 3, },
@@ -48923,6 +48925,33 @@ sc.proc_spells = {
 		gcd = 1.5000001,
 		train = 0,
 		flags = bit.bor(0, spell_flags.cd, spell_flags.instant, spell_flags.eval),
+	},
+	[37563] = {
+		periodic = {
+			min = 50,
+			max = 50,
+			var = 0,
+			tick_time = 3.0000002,
+			dur = 9,
+			school1 = schools.holy,
+			coef = 0,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			threat_mod = -0.75,
+			flags = bit.bor(0, comp_flags.cant_crit, comp_flags.periodic),
+		},
+		cast_time = 0,
+		cost = 0,
+		power_type = powers.mana,
+		rank = 1,
+		lvl_req = 40,
+		lvl_max = 70,
+		lvl_outdated = 0,
+		base_id = 37563,
+		gcd = 0,
+		train = 0,
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
 	},
 	[23687] = {
 		direct = {
@@ -49455,6 +49484,33 @@ sc.proc_spells = {
 		gcd = 0,
 		train = 0,
 		flags = bit.bor(0, spell_flags.eval),
+	},
+	[22009] = {
+		periodic = {
+			min = 63,
+			max = 63,
+			var = 0,
+			tick_time = 3.0000002,
+			dur = 15.000001,
+			school1 = schools.holy,
+			coef = 0.2,
+			per_lvl = 0,
+			per_lvl_sq = 0,
+			jump_amp = 1,
+			threat_mod = -0.75,
+			flags = bit.bor(0, comp_flags.cant_crit, comp_flags.periodic),
+		},
+		cast_time = 0,
+		cost = 0,
+		power_type = powers.mana,
+		rank = 0,
+		lvl_req = 32,
+		lvl_max = 37,
+		lvl_outdated = 0,
+		base_id = 22009,
+		gcd = 0,
+		train = 0,
+		flags = bit.bor(0, spell_flags.heal, spell_flags.instant, spell_flags.eval),
 	},
 	[46579] = {
 		direct = {
@@ -52860,6 +52916,8 @@ sc.set_procs = {
 	[141] = {{3, 9233}, },
 	[719] = {{2, 41989}, },
 	[142] = {{2, 18979}, },
+	[211] = {{8, 22010}, },
+	[663] = {{2, 37564}, },
 };
 sc.suffix_ids = {
 	[5] = {79,},

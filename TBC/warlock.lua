@@ -8,11 +8,6 @@ local comp_flags = sc.comp_flags
 sc.equippable_weapons_mask = 558208;
 sc.equippable_armors_mask = 3;
 sc.lookups = {
-	shadow_vulnerability = 17794,
-};
-sc.dummies = {
-	[17804] = {{2, 2, 0},{24, 24, 1},},
-	[17805] = {{4, 4, 0},{60, 60, 1},},
 };
 sc.dummy_values = {
 	soul_siphon_pct = {2,4,},

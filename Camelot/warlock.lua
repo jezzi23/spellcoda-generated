@@ -10,19 +10,9 @@ sc.equippable_armors_mask = 3;
 sc.lookups = {
 	shadow_vulnerability = 17794,
 	improved_life_tap = 18182,
-	soul_siphon = 17804,
 	demonic_brand = 1293695,
 	demonic_brand_shadow = 1293697,
 	demonic_brand_fire = 1293698,
-	unholy_power = 18769,
-	master_demonologist = 23785,
-};
-sc.dummies = {
-	[18182] = {{0, 0, 0, 83225},},
-	[17804] = {{12, 12, 0, 83217},},
-	[1293695] = {{-50, -50, 0, 83195},{3, 3, 1, 103069},},
-	[18769] = {{10, 10, 0, 83209},},
-	[23785] = {{10, 10, 0, 83191},{10, 10, 1, 85471},{10, 10, 2, 85470},{10, 10, 3, 85469},},
 };
 sc.dummy_values = {
 	soul_siphon_pct = {4,8,12,},

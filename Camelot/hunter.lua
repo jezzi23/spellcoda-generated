@@ -10,9 +10,6 @@ sc.equippable_armors_mask = 15;
 sc.lookups = {
 	focused_fire = 1223755,
 };
-sc.dummies = {
-	[1223755] = {{2, 2, 0, 82830},},
-};
 sc.dummy_values = {
 	focused_fire_pct = {1,2,},
 };
@@ -11656,6 +11653,8 @@ local passives = {
 			{"raw", "cast_haste", 0, nil, 1, 12},
 			{"raw", "phys_crit", 0, nil, 32, 13},
 			{"by_school", "crit", 0, {1,2,3,4,5,6,7,}, 32, 14},
+			{"raw", "target_parry", 0, nil, 0, 16},
+			{"raw", "target_dodge", 0, nil, 0, 17},
 			{"raw", "dodge", 0, nil, 2, 18},
 	},
 	[416189] = {
@@ -11676,6 +11675,8 @@ local passives = {
 			{"by_school", "crit", 0, {1,2,3,4,5,6,7,}, 32, 14},
 			{"by_attr", "stat_flat", 0, {4,}, 2, 15},
 			{"raw", "mp5_flat", 0, nil, 0, 16},
+			{"raw", "target_parry", 0, nil, 0, 17},
+			{"raw", "target_dodge", 0, nil, 0, 18},
 			{"raw", "healing_power_flat", 0, nil, 2, 19},
 	},
 	[24552] = {
