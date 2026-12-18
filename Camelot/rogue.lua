@@ -8099,6 +8099,7 @@ local set_effects = {
 	},
 	[1301088] = {
 			{"creature", "ap_flat", 36, {64,}, 0, 0},
+			{"creature", "rap_flat", 36, {64,}, 0, 1},
 	},
 	[468438] = {
 			{"ability", "crit", 0.29999998, {8676,}, 0, 0},

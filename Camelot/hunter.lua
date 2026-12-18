@@ -11508,6 +11508,7 @@ local set_effects = {
 	},
 	[1301078] = {
 			{"creature", "ap_flat", 36, {1,}, 0, 0},
+			{"creature", "rap_flat", 36, {1,}, 0, 1},
 	},
 	[1300945] = {
 			{"raw", "melee_haste", 0.01, nil, 33, 0},

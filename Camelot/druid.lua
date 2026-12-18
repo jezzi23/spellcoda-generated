@@ -11375,6 +11375,7 @@ local set_effects = {
 	},
 	[1301075] = {
 			{"creature", "ap_flat", 36, {4,}, 0, 0},
+			{"creature", "rap_flat", 36, {4,}, 0, 1},
 	},
 	[455858] = {
 			{"raw", "phys_hit", 0.03, nil, 0, 0},
@@ -11407,6 +11408,7 @@ local set_effects = {
 	},
 	[1301084] = {
 			{"creature", "ap_flat", 36, {32,}, 0, 0},
+			{"creature", "rap_flat", 36, {32,}, 0, 1},
 	},
 	[1218443] = {
 			{"ability", "effect_mod", 0.19999999, {8921,414684,414687,414689,}, 0, 0},

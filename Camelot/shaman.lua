@@ -8972,6 +8972,7 @@ local set_effects = {
 	},
 	[1301090] = {
 			{"creature", "ap_flat", 36, {8,}, 0, 0},
+			{"creature", "rap_flat", 36, {8,}, 0, 1},
 	},
 	[21899] = {
 			{"ability", "jump_amp", 0.29999998, {1064,}, 0, 0},

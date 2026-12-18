@@ -8078,6 +8078,7 @@ local set_effects = {
 	},
 	[1301095] = {
 			{"creature", "ap_flat", 36, {64,}, 0, 0},
+			{"creature", "rap_flat", 36, {64,}, 0, 1},
 	},
 	[457651] = {
 			{"aura_pts_flat", 2, 0.099999994, {7376,}, 0, 0},
